@@ -37,5 +37,31 @@
     "kind": "photo",
     "msg_id": 38,
     "sent_at": "2026-11-28T10:16:41.449340+00:00"
+  },
+  {
+    "id8": "e498e3b5",
+    "hash": "e498e3b54172d2b154fcf256dfc1c7ea2d9fea0d9f2088360a3daa804fda72a0",
+    "title": "Британский оператор O2 отправил Backstreet Boys в космос",
+    "link": "https://www.sostav.ru/publication/britanskij-operator-o2-otpravil-backstreet-boys-v-kosmos-88993.html",
+    "summary": "Бренд объединил в рекламной кампании ностальгию по 1990-м и космическую эстетику",
+    "image_url": "https://www.sostav.ru/images/news/2026/11/28/preview/88993_st.jpg",
+    "chat_id": 458668130,
+    "num": 4,
+    "kind": "photo",
+    "msg_id": 39,
+    "sent_at": "2026-11-28T18:18:19.836753+00:00"
+  },
+  {
+    "id8": "23115af6",
+    "hash": "23115af6f1adba07dfeed81ae007177d976831d458b70d8f2004c55a110a869f",
+    "title": "«Яндекс» предложил пользователям Telegram позвонить «Алисе AI»",
+    "link": "https://www.sostav.ru/publication/yandeks-predlozhil-polzovatelyam-telegram-pozvonit-alise-ai-88992.html",
+    "summary": "Команда нейросети запустила горячую линию в рамках промокампании режима «Действуй!»",
+    "image_url": "https://www.sostav.ru/images/news/2026/11/28/preview/88992_st.jpg",
+    "chat_id": 458668130,
+    "num": 5,
+    "kind": "photo",
+    "msg_id": 40,
+    "sent_at": "2026-11-28T18:18:23.228697+00:00"
   }
 ]
