@@ -1,44 +1,5 @@
 [
   {
-    "id8": "e71d9e8b",
-    "hash": "e71d9e8bce9dc5bd4cf8d44079ae2905813130e5dc12fa26cdd7f6ac148b7de6",
-    "title": "Глава Telegram предупредил пользователей iPhone об опасности",
-    "link": "https://4pda.to/2026/11/28/463829/glava_telegram_predupredil_polzovatelej_iphone_ob_opasnosti/",
-    "summary": "Пользователи Telegram на iPhone начали получать от мессенджера предупреждения о необходимости срочно обновить iOS. Сервис утверждает, что устаревшие версии системы содержат уязвимости, которые могут поставить [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 1,
-    "kind": "text",
-    "msg_id": 36,
-    "sent_at": "2026-11-28T10:16:38.451204+00:00"
-  },
-  {
-    "id8": "65f037f6",
-    "hash": "65f037f6d7fbe8215d022c57f46ff40422a7a957ade78b3f8354935b7b7a08ed",
-    "title": "Россияне рассказали, какие подарки получали от брендов",
-    "link": "https://www.sostav.ru/publication/rossiyane-rasskazali-kakie-podarki-im-daryat-brendy-88988.html",
-    "summary": "Чаще всего это пробники продукции, сувениры или аксессуары",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/27/preview/88988_st.jpg",
-    "chat_id": 458668130,
-    "num": 2,
-    "kind": "photo",
-    "msg_id": 37,
-    "sent_at": "2026-11-28T10:16:38.665450+00:00"
-  },
-  {
-    "id8": "3c733bf8",
-    "hash": "3c733bf800d55f5a8db6e901c1dcc208313095c8f01caca86ce9a888dd56c0e3",
-    "title": "ПСБ для бизнеса: два ТВ-проекта для вдохновения историей и поддержки предпринимателей",
-    "link": "https://www.sostav.ru/publication/psb-dlya-biznesa-dva-tv-proekta-dlya-vdokhnoveniya-istoriej-i-podderzhki-predprinimatelej-88938.html",
-    "summary": "Как банк ПСБ объединил историческую память о предпринимателях прошлого с реальной поддержкой малого и среднего бизнеса",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/26/preview/88938_st.jpg",
-    "chat_id": 458668130,
-    "num": 3,
-    "kind": "photo",
-    "msg_id": 38,
-    "sent_at": "2026-11-28T10:16:41.449340+00:00"
-  },
-  {
     "id8": "e498e3b5",
     "hash": "e498e3b54172d2b154fcf256dfc1c7ea2d9fea0d9f2088360a3daa804fda72a0",
     "title": "Британский оператор O2 отправил Backstreet Boys в космос",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 40,
     "sent_at": "2026-11-28T18:18:23.228697+00:00"
+  },
+  {
+    "id8": "0e3733f2",
+    "hash": "0e3733f2fe7e33b2d77693c69e29f4a85d970cba0ad9b6fb594ee89aae258c3a",
+    "title": "Google запатентовала телеканал со зрителем в главной роли",
+    "link": "https://4pda.to/2026/11/29/463666/google_zapatentovala_telekanal_so_zritelem_v_glavnoj_roli/",
+    "summary": "Google подала заявку на патент телеканала, который будет создавать фильмы и сериалы с помощью ИИ. Главным героем таких шоу станет сам зритель. Система сможет использовать его внешность и голос, а сюжеты [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 6,
+    "kind": "text",
+    "msg_id": 41,
+    "sent_at": "2026-11-29T13:14:05.892009+00:00"
+  },
+  {
+    "id8": "554a8558",
+    "hash": "554a8558dc980311d9292bbdc9c96eceda1de21d7c09f2a714cb5d7c7871ca3e",
+    "title": "ASUS снизит количество оперативной памяти в бюджетных ПК до 8 ГБ",
+    "link": "https://4pda.to/2026/11/29/463676/asus_snizit_kolichestvo_operativnoj_pamyati_v_byudzhetnykh_pk_do_8_gb/",
+    "summary": "В ASUS допустили, что вскоре бюджетные компьютеры компании снова будут комплектоваться 8 ГБ оперативной памяти. Об этом рассказал генеральный директор во время отчёта за третий квартал 2026 года. Причина [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 7,
+    "kind": "text",
+    "msg_id": 42,
+    "sent_at": "2026-11-29T13:14:06.043865+00:00"
+  },
+  {
+    "id8": "674f6916",
+    "hash": "674f691671cacb914da9417c911a79a99abb19c47e2d016775cd7c124204bfe0",
+    "title": "Китайские роботы теперь учатся шить одежду [ВИДЕО]",
+    "link": "https://4pda.to/2026/11/29/463672/kitajskie_roboty_teper_uchatsya_shit_odezhdu_video/",
+    "summary": "Китайская компания Peacebird испытывает роботов для автоматизации швейного производства. Машины уже проходят испытания на фабрике в городе Нинбо. Во время недавней демонстрации они успешно работали с манжетами [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 8,
+    "kind": "text",
+    "msg_id": 43,
+    "sent_at": "2026-11-29T13:14:06.174728+00:00"
   }
 ]
