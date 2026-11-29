@@ -1,31 +1,5 @@
 [
   {
-    "id8": "e498e3b5",
-    "hash": "e498e3b54172d2b154fcf256dfc1c7ea2d9fea0d9f2088360a3daa804fda72a0",
-    "title": "Британский оператор O2 отправил Backstreet Boys в космос",
-    "link": "https://www.sostav.ru/publication/britanskij-operator-o2-otpravil-backstreet-boys-v-kosmos-88993.html",
-    "summary": "Бренд объединил в рекламной кампании ностальгию по 1990-м и космическую эстетику",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/28/preview/88993_st.jpg",
-    "chat_id": 458668130,
-    "num": 4,
-    "kind": "photo",
-    "msg_id": 39,
-    "sent_at": "2026-11-28T18:18:19.836753+00:00"
-  },
-  {
-    "id8": "23115af6",
-    "hash": "23115af6f1adba07dfeed81ae007177d976831d458b70d8f2004c55a110a869f",
-    "title": "«Яндекс» предложил пользователям Telegram позвонить «Алисе AI»",
-    "link": "https://www.sostav.ru/publication/yandeks-predlozhil-polzovatelyam-telegram-pozvonit-alise-ai-88992.html",
-    "summary": "Команда нейросети запустила горячую линию в рамках промокампании режима «Действуй!»",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/28/preview/88992_st.jpg",
-    "chat_id": 458668130,
-    "num": 5,
-    "kind": "photo",
-    "msg_id": 40,
-    "sent_at": "2026-11-28T18:18:23.228697+00:00"
-  },
-  {
     "id8": "0e3733f2",
     "hash": "0e3733f2fe7e33b2d77693c69e29f4a85d970cba0ad9b6fb594ee89aae258c3a",
     "title": "Google запатентовала телеканал со зрителем в главной роли",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 43,
     "sent_at": "2026-11-29T13:14:06.174728+00:00"
+  },
+  {
+    "id8": "00a6302d",
+    "hash": "00a6302d1ab6dabf988aa1a0e86f9ae2b79fe5f26a33c313da4ee21526e9efc7",
+    "title": "Нейросети погубили ретро-игровую премию. Организаторы не могут понять, кто писал код",
+    "link": "https://4pda.to/2026/11/29/463774/nejroseti_pogubili_retro_igrovuyu_premiyu_organizatory_ne_mogut_ponyat_kto_pisal_kod/",
+    "summary": "До любителей старых консолей тоже добрался вайбкодинг. Причём нейросети настолько упростили создание ретро-игр, что организатор ежегодной премии Atari Homebrew Awards решил вовсе её отменить. На протяжении [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 9,
+    "kind": "text",
+    "msg_id": 44,
+    "sent_at": "2026-11-29T21:23:04.077198+00:00"
+  },
+  {
+    "id8": "2f3c208c",
+    "hash": "2f3c208c9d9425fcf0a87ca363aae8c4dd54e470bcc7cb0ac2f39304034e9e6b",
+    "title": "Разработчикам Ubisoft придётся оправдываться за отказ от нейросетей",
+    "link": "https://4pda.to/2026/11/29/463779/razrabotchikam_ubisoft_pridyotsya_opravdyvatsya_za_otkaz_ot_nejrosetej/",
+    "summary": "Пока одни игровые студии гордо заявляют, что обошлись без помощи нейросетей, в Ubisoft такой подход уже не приветствуется. Французский издатель хочет сократить сроки производства игр с помощью ИИ, причём [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 10,
+    "kind": "text",
+    "msg_id": 45,
+    "sent_at": "2026-11-29T21:23:04.285675+00:00"
   }
 ]
