@@ -37,5 +37,31 @@
     "kind": "photo",
     "msg_id": 48,
     "sent_at": "2026-12-01T02:48:27.547708+00:00"
+  },
+  {
+    "id8": "0bdf1091",
+    "hash": "0bdf1091c26ed4063f469e6aebf209be0e985ac5c2ed96721cfd460351c096da",
+    "title": "Как вертикальные ролики стали новой рекламой",
+    "link": "https://www.sostav.ru/publication/kak-vertikalnye-roliki-stali-novoj-reklamoj-89056.html",
+    "summary": "Борьба за досмотр, конкуренция с блогерами и новые способы привлечения аудитории",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/01/preview/89056_st.jpg",
+    "chat_id": 458668130,
+    "num": 4,
+    "kind": "photo",
+    "msg_id": 49,
+    "sent_at": "2026-12-01T19:59:12.245419+00:00"
+  },
+  {
+    "id8": "4e6bd093",
+    "hash": "4e6bd0930abd25dad15bc487f079eb1e3b32ca2a32c4606166dbe57e25662295",
+    "title": "Бюджетный iPhone 18e станет ближе к базовому iPhone 18",
+    "link": "https://4pda.to/2026/12/01/463915/byudzhetnyj_iphone_18e_stanet_blizhe_k_bazovomu_iphone_18/",
+    "summary": "В сети появились фотографии макета будущего iPhone 18e. Судя по снимкам, Apple может наконец отказаться в бюджетной модели от привычной «чёлки» в пользу Dynamic Island. Вместе с тем стали известны новые [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 5,
+    "kind": "text",
+    "msg_id": 50,
+    "sent_at": "2026-12-01T19:59:15.410631+00:00"
   }
 ]
