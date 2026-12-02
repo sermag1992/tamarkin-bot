@@ -1,44 +1,5 @@
 [
   {
-    "id8": "731ce50c",
-    "hash": "731ce50c3e224aa3321bf30395bc7c2088d8383273fc055ffc652670570e1ecd",
-    "title": "Реверс-инжиниринг успеха: «Северсталь» и Braining Group разобрали шесть громких HR-проектов",
-    "link": "https://www.sostav.ru/publication/revers-inzhiniring-uspekha-88859.html",
-    "summary": "Практическое руководство с 29 советами от лидеров рынка поможет упаковать проект для премий",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/24/preview/88859_st.jpg",
-    "chat_id": 458668130,
-    "num": 1,
-    "kind": "photo",
-    "msg_id": 46,
-    "sent_at": "2026-12-01T02:48:20.731759+00:00"
-  },
-  {
-    "id8": "5a675a5d",
-    "hash": "5a675a5df4ee9c4ba4f70e66d8a39be02b562413e3d023c94c161d521c79a176",
-    "title": "Как превратить презентацию коллекции в театральную премьеру: кейс O’STIN и povod.ovod",
-    "link": "https://www.sostav.ru/publication/kak-prevratit-prezentatsiyu-kollektsii-v-teatralnuyu-premeru-89020.html",
-    "summary": "Спектакль «Сны Сережи» в Шереметевском дворце выполнил план продаж на 157% и увеличил средний чек на 31%",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/30/preview/89020_st.jpg",
-    "chat_id": 458668130,
-    "num": 2,
-    "kind": "photo",
-    "msg_id": 47,
-    "sent_at": "2026-12-01T02:48:24.314963+00:00"
-  },
-  {
-    "id8": "f4d842d5",
-    "hash": "f4d842d519cc8b9f47d7860b1268f6ca6bbeac5fe1f7830d172bf2595bdbc75a",
-    "title": "69% потребителей ожидают от блогеров маркировки рекламных материалов",
-    "link": "https://www.sostav.ru/publication/69-potrebitelej-ozhidayut-ot-blogerov-markirovki-reklamnykh-materialov-89032.html",
-    "summary": "Только четверть аудитории считает, что инфлюенсеры регулярно раскрывают информацию о платных партнерствах с брендами",
-    "image_url": "https://www.sostav.ru/images/news/2026/11/30/preview/89032_st.jpg",
-    "chat_id": 458668130,
-    "num": 3,
-    "kind": "photo",
-    "msg_id": 48,
-    "sent_at": "2026-12-01T02:48:27.547708+00:00"
-  },
-  {
     "id8": "0bdf1091",
     "hash": "0bdf1091c26ed4063f469e6aebf209be0e985ac5c2ed96721cfd460351c096da",
     "title": "Как вертикальные ролики стали новой рекламой",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 50,
     "sent_at": "2026-12-01T19:59:15.410631+00:00"
+  },
+  {
+    "id8": "71ed3624",
+    "hash": "71ed36243de6c09c7d9be13e4373cd709ae415e587be5939afb9ef3e4c02efe0",
+    "title": "39% опрошенных россиян сообщили о наличии правил использования ИИ в своих компаниях",
+    "link": "https://www.sostav.ru/publication/39-oproshennykh-rossiyan-soobshchili-o-nalichii-pravil-ispolzovaniya-ii-v-svoikh-kompaniyakh-89111.html",
+    "summary": "Главными рисками применения ИИ сотрудники назвали утечки данных и недостоверность ответов нейросетей",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89111_st.jpg",
+    "chat_id": 458668130,
+    "num": 6,
+    "kind": "photo",
+    "msg_id": 51,
+    "sent_at": "2026-12-02T16:03:46.441145+00:00"
+  },
+  {
+    "id8": "a7763b79",
+    "hash": "a7763b79fdf5aaf151b7c3a65329a82ad75c8553b6bb46db6ad351b387ef7802",
+    "title": "В Telegram появится новостная лента с рекомендациями",
+    "link": "https://www.sostav.ru/publication/v-telegram-poyavitsya-novostnaya-lenta-s-rekomendatsiyami-89110.html",
+    "summary": "Об этом Павел Дуров* сообщил на форуме Blockchain Life 2026",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89110_st.jpg",
+    "chat_id": 458668130,
+    "num": 7,
+    "kind": "photo",
+    "msg_id": 52,
+    "sent_at": "2026-12-02T16:03:49.701692+00:00"
+  },
+  {
+    "id8": "7b2d1445",
+    "hash": "7b2d1445abc1d833c0122085272b3f293494054d3808ea1273ad254e4025c4cb",
+    "title": "Миллион подписчиков — еще не комьюнити: почему брендам нужны свои люди, а не просто охваты",
+    "link": "https://www.sostav.ru/publication/million-podpischikov-eshche-ne-komyuniti-89091.html",
+    "summary": "Как превратить разовые активации в сообщество, которое укрепляет доверие, развивает продукт и стимулирует продажи",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89091_st.jpg",
+    "chat_id": 458668130,
+    "num": 8,
+    "kind": "photo",
+    "msg_id": 53,
+    "sent_at": "2026-12-02T16:03:50.992576+00:00"
   }
 ]
