@@ -37,5 +37,31 @@
     "kind": "photo",
     "msg_id": 56,
     "sent_at": "2026-12-03T18:03:10.163583+00:00"
+  },
+  {
+    "id8": "0676b229",
+    "hash": "0676b229d724b00f7ea1e455933c7a08c384e51fef60bfea811ca328dd8dd9ae",
+    "title": "От неваляшки до динозавров: подборка ноябрьских рекламных роликов",
+    "link": "https://www.sostav.ru/publication/2342342222-89115.html",
+    "summary": "Бренды зовут на рыбалку с ИИ, отправляют праздничные столы в миграцию и обещают заморозить цены, даже если вернутся динозавры",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89115_st.jpg",
+    "chat_id": 458668130,
+    "num": 4,
+    "kind": "photo",
+    "msg_id": 57,
+    "sent_at": "2026-12-04T09:36:23.439497+00:00"
+  },
+  {
+    "id8": "5530bfb7",
+    "hash": "5530bfb7a73887f5dfa0f01121d9a19c7313fe064c8377f5bc5bfb0b412bce6f",
+    "title": "27% предпринимателей ждут положительных изменений экономической ситуации в 2027 году",
+    "link": "https://www.sostav.ru/publication/bolshe-chetverti-predprinimatelej-zhdut-polozhitelnykh-izmenenij-ekonomicheskoj-situatsii-v-2027-godu-89162.html",
+    "summary": "Основной приоритет для бизнеса — сохранить текущий масштаб и финансовую устойчивость",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89162_st.jpg",
+    "chat_id": 458668130,
+    "num": 5,
+    "kind": "photo",
+    "msg_id": 58,
+    "sent_at": "2026-12-04T09:36:25.093617+00:00"
   }
 ]
