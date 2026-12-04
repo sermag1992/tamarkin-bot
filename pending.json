@@ -1,44 +1,5 @@
 [
   {
-    "id8": "4226985b",
-    "hash": "4226985b2e94e001ae337f1b90af9b9e955e87ef5caecc450d8b4a33e7ca8fcc",
-    "title": "«585 Золотой» разместил поздравления юристам на цифровых экранах «Москва-Сити»",
-    "link": "https://www.sostav.ru/publication/585-zolotoj-razmestil-pozdravleniya-yuristam-na-tsifrovykh-ekranakh-moskva-siti-89146.html",
-    "summary": "Бренд посвятил специалистам в области права рекламные макеты с мелким шрифтом",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/03/preview/89146_st.jpg",
-    "chat_id": 458668130,
-    "num": 1,
-    "kind": "photo",
-    "msg_id": 54,
-    "sent_at": "2026-12-03T18:03:07.107020+00:00"
-  },
-  {
-    "id8": "07f6fc76",
-    "hash": "07f6fc7688d3b2fb908da8be59e510709ce82423377b06338bc95518d70781b8",
-    "title": "Опубликованы первые примеры снимков на камеру Xiaomi 18 [ФОТО]",
-    "link": "https://4pda.to/2026/12/03/464008/opublikovany_pervye_primery_snimkov_na_kameru_xiaomi_18_foto/",
-    "summary": "Вслед за официальным тизером Xiaomi 18 в сети появились первые снимки, сделанные на камеру будущей новинки бренда. Генеральный директор Xiaomi Лу Вэйбин опубликовал их в соцсети Weibo, а заодно [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 2,
-    "kind": "text",
-    "msg_id": 55,
-    "sent_at": "2026-12-03T18:03:10.008118+00:00"
-  },
-  {
-    "id8": "2fe79e42",
-    "hash": "2fe79e42c01f9e1c821b85e22e8f18f6a099b6eb69f965e48f2146deb2fe648a",
-    "title": "Кейс «ИДС Боржоми» и Advelop: как победить цифровой MisMatch в медиапланах",
-    "link": "https://www.sostav.ru/publication/kejs-ids-borzhomi-i-advelop-kak-pobedit-tsifrovoj-mismatch-v-mediaplanakh-89109.html",
-    "summary": "Уйти от «догадок» к реальным метрикам охвата и частоты кросс-медийной кампании",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89109_st.jpg",
-    "chat_id": 458668130,
-    "num": 3,
-    "kind": "photo",
-    "msg_id": 56,
-    "sent_at": "2026-12-03T18:03:10.163583+00:00"
-  },
-  {
     "id8": "0676b229",
     "hash": "0676b229d724b00f7ea1e455933c7a08c384e51fef60bfea811ca328dd8dd9ae",
     "title": "От неваляшки до динозавров: подборка ноябрьских рекламных роликов",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 58,
     "sent_at": "2026-12-04T09:36:25.093617+00:00"
+  },
+  {
+    "id8": "8c319942",
+    "hash": "8c31994225d5dc260196a87e389027f77dd039791e38c12d92ee5958bb5c2d6a",
+    "title": "S7 Airlines объединила аудио и видео в рекламной кампании на музыкальных площадках",
+    "link": "https://www.sostav.ru/publication/s7-airlines-obedinila-audio-i-video-v-reklamnoj-kampanii-na-muzykalnykh-ploshchadkakh-89188.html",
+    "summary": "Среди тех, кто слышал и видел рекламу, знание авиакомпании оказалось на 33 п.п. выше, чем в контрольной группе",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89188_st.jpg",
+    "chat_id": 458668130,
+    "num": 6,
+    "kind": "photo",
+    "msg_id": 59,
+    "sent_at": "2026-12-04T18:18:57.429531+00:00"
+  },
+  {
+    "id8": "d00a8100",
+    "hash": "d00a8100820672def39bf18219b41198bfaaaa98364de13f3e8828dfc5e55f77",
+    "title": "«Энергия спокойной силы»: «Промомед» выходит на Comic Con «Игромир»",
+    "link": "https://www.sostav.ru/publication/promomed-vykhodit-na-comic-con-igromir-89183.html",
+    "summary": "Компания представила бренд «Брейнмакс» и сделала знакомство с игровой аудиторией частью стратегии его продвижения",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89183_st.jpg",
+    "chat_id": 458668130,
+    "num": 7,
+    "kind": "photo",
+    "msg_id": 60,
+    "sent_at": "2026-12-04T18:18:58.016755+00:00"
+  },
+  {
+    "id8": "1435fc49",
+    "hash": "1435fc49f58524804ba71968f54f2ddc80e8a4d3a93cd002f6130915c9ba9cce",
+    "title": "Без лишних кликов: как ПСБ встраивает ИИ в сайт",
+    "link": "https://www.sostav.ru/publication/bez-lishnikh-klikov-kak-psb-vstraivaet-ii-v-sajt-89098.html",
+    "summary": "Маркетинг банка запустил ИИ на psbank.ru и уже готовит продолжение",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89098_st.jpg",
+    "chat_id": 458668130,
+    "num": 8,
+    "kind": "photo",
+    "msg_id": 61,
+    "sent_at": "2026-12-04T18:19:01.107017+00:00"
   }
 ]
