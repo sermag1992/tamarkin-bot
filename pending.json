@@ -1,44 +1,5 @@
 [
   {
-    "id8": "8c319942",
-    "hash": "8c31994225d5dc260196a87e389027f77dd039791e38c12d92ee5958bb5c2d6a",
-    "title": "S7 Airlines объединила аудио и видео в рекламной кампании на музыкальных площадках",
-    "link": "https://www.sostav.ru/publication/s7-airlines-obedinila-audio-i-video-v-reklamnoj-kampanii-na-muzykalnykh-ploshchadkakh-89188.html",
-    "summary": "Среди тех, кто слышал и видел рекламу, знание авиакомпании оказалось на 33 п.п. выше, чем в контрольной группе",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89188_st.jpg",
-    "chat_id": 458668130,
-    "num": 6,
-    "kind": "photo",
-    "msg_id": 59,
-    "sent_at": "2026-12-04T18:18:57.429531+00:00"
-  },
-  {
-    "id8": "d00a8100",
-    "hash": "d00a8100820672def39bf18219b41198bfaaaa98364de13f3e8828dfc5e55f77",
-    "title": "«Энергия спокойной силы»: «Промомед» выходит на Comic Con «Игромир»",
-    "link": "https://www.sostav.ru/publication/promomed-vykhodit-na-comic-con-igromir-89183.html",
-    "summary": "Компания представила бренд «Брейнмакс» и сделала знакомство с игровой аудиторией частью стратегии его продвижения",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89183_st.jpg",
-    "chat_id": 458668130,
-    "num": 7,
-    "kind": "photo",
-    "msg_id": 60,
-    "sent_at": "2026-12-04T18:18:58.016755+00:00"
-  },
-  {
-    "id8": "1435fc49",
-    "hash": "1435fc49f58524804ba71968f54f2ddc80e8a4d3a93cd002f6130915c9ba9cce",
-    "title": "Без лишних кликов: как ПСБ встраивает ИИ в сайт",
-    "link": "https://www.sostav.ru/publication/bez-lishnikh-klikov-kak-psb-vstraivaet-ii-v-sajt-89098.html",
-    "summary": "Маркетинг банка запустил ИИ на psbank.ru и уже готовит продолжение",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/02/preview/89098_st.jpg",
-    "chat_id": 458668130,
-    "num": 8,
-    "kind": "photo",
-    "msg_id": 61,
-    "sent_at": "2026-12-04T18:19:01.107017+00:00"
-  },
-  {
     "id8": "98e689cb",
     "hash": "98e689cb2ae8491ded55cdaa3196c7041bcb0323b265f802631d7568c1ef5562",
     "title": "Австралийцы нашли способ запутать ИИ с помощью обычных букв",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 63,
     "sent_at": "2026-12-05T17:54:17.860477+00:00"
+  },
+  {
+    "id8": "1cf9191e",
+    "hash": "1cf9191e2e07afe359c61550e7673d71079cbfd4fe9372be30df13d3b56782f8",
+    "title": "Исследование: всё больше людей используют ChatGPT в качестве психолога",
+    "link": "https://4pda.to/2026/12/05/463966/issledovanie_vsyo_bolshe_lyudej_ispolzuyut_chatgpt_v_kachestve_psikhologa/",
+    "summary": "Всё больше молодых людей обращаются к чат-ботам за психологической поддержкой. Согласно новому исследованию, такой опыт связан с более выраженными симптомами тревоги и депрессии. Учёные опросили 1500 [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 11,
+    "kind": "text",
+    "msg_id": 64,
+    "sent_at": "2026-12-05T23:30:11.775322+00:00"
+  },
+  {
+    "id8": "a6071b26",
+    "hash": "a6071b26e88da351f32bd37b579941549bbd3cfef35904945aedcca0054d8e48",
+    "title": "Не бюджетный и не Pro: кому подойдёт новый планшет HUAWEI MatePad Air 2026 и для каких задач?",
+    "link": "https://4pda.to/2026/12/05/464027/ne_byudzhetnyj_i_ne_pro_komu_podojdyot_novyj_planshet_huawei_matepad_air_2026_i_dlya_kakikh_zadach/",
+    "summary": "Планшет давно перестал быть просто устройством для просмотра сериалов на диване. Но и покупать профессиональную модель ради работы с документами, творческих увлечений и развлечений необязательно. На примере [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 12,
+    "kind": "text",
+    "msg_id": 65,
+    "sent_at": "2026-12-05T23:30:11.928336+00:00"
+  },
+  {
+    "id8": "9721e917",
+    "hash": "9721e917a810675a22ad17529dbe67d519178b6c433a1f140f0b6b790214b97b",
+    "title": "Бритни Спирс запустила собственный ювелирный бренд",
+    "link": "https://www.sostav.ru/publication/britni-spirs-zapustila-sobstvennyj-yuvelirnyj-brend-89191.html",
+    "summary": "Продажи дебютной коллекции стартовали в день 45-летия артистки",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/05/preview/89191_st.jpg",
+    "chat_id": 458668130,
+    "num": 13,
+    "kind": "photo",
+    "msg_id": 66,
+    "sent_at": "2026-12-05T23:30:12.096430+00:00"
   }
 ]
