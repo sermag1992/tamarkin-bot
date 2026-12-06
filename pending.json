@@ -1,31 +1,5 @@
 [
   {
-    "id8": "98e689cb",
-    "hash": "98e689cb2ae8491ded55cdaa3196c7041bcb0323b265f802631d7568c1ef5562",
-    "title": "Австралийцы нашли способ запутать ИИ с помощью обычных букв",
-    "link": "https://www.sostav.ru/publication/avstralijtsy-nashli-sposob-zaputat-ii-s-pomoshchyu-obychnykh-bukv-89192.html",
-    "summary": "Новый шрифт защищает публикации от автоматического сбора данных для обучения нейросетей",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/05/preview/89192_st.jpg",
-    "chat_id": 458668130,
-    "num": 9,
-    "kind": "photo",
-    "msg_id": 62,
-    "sent_at": "2026-12-05T17:54:15.919434+00:00"
-  },
-  {
-    "id8": "ddc543c0",
-    "hash": "ddc543c0eda465a5d8e5b55fa74ef487919f7a8793a5f92a579fc9677110f639",
-    "title": "ИИ-трек получил главную награду на популярном южнокорейском шоу",
-    "link": "https://4pda.to/2026/12/05/463983/ii_trek_poluchil_glavnuyu_nagradu_na_populyarnom_yuzhnokorejskom_shou/",
-    "summary": "Южнокорейское музыкальное шоу SBS Inkigayo оказалось в центре скандала после того, как присудило главный приз недели композиции, сгенерированной с помощью нейросети. Несмотря на критику, организаторы [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 10,
-    "kind": "text",
-    "msg_id": 63,
-    "sent_at": "2026-12-05T17:54:17.860477+00:00"
-  },
-  {
     "id8": "1cf9191e",
     "hash": "1cf9191e2e07afe359c61550e7673d71079cbfd4fe9372be30df13d3b56782f8",
     "title": "Исследование: всё больше людей используют ChatGPT в качестве психолога",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 66,
     "sent_at": "2026-12-05T23:30:12.096430+00:00"
+  },
+  {
+    "id8": "ea742697",
+    "hash": "ea74269742e1edaaa83267d9e68b64489036f12fb479781b4549d332b0cdaf84",
+    "title": "Snickers возвращается на Super Bowl после семилетнего перерыва",
+    "link": "https://www.sostav.ru/publication/snickers-vozvrashchaetsya-na-super-bowl-posle-semiletnego-pereryva-89196.html",
+    "summary": "Бренд продолжит развивать кампанию «Ты — не ты, когда голоден»",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89196_st.jpg",
+    "chat_id": 458668130,
+    "num": 14,
+    "kind": "photo",
+    "msg_id": 67,
+    "sent_at": "2026-12-06T21:32:10.881066+00:00"
+  },
+  {
+    "id8": "0edeff85",
+    "hash": "0edeff858fb6c33509dbde0177b40471c920305a52c45834575baf5fc7275aa8",
+    "title": "YouTube лишит ИИ-музыку доходов от подписок",
+    "link": "https://www.sostav.ru/publication/youtube-lishit-ii-muzyku-dokhodov-ot-podpisok-89194.html",
+    "summary": "Платформа меняет правила монетизации музыкального контента, созданного искусственным интеллектом",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89194_st.jpg",
+    "chat_id": 458668130,
+    "num": 15,
+    "kind": "photo",
+    "msg_id": 68,
+    "sent_at": "2026-12-06T21:32:13.125437+00:00"
   }
 ]
