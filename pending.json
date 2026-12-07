@@ -1,44 +1,5 @@
 [
   {
-    "id8": "1cf9191e",
-    "hash": "1cf9191e2e07afe359c61550e7673d71079cbfd4fe9372be30df13d3b56782f8",
-    "title": "Исследование: всё больше людей используют ChatGPT в качестве психолога",
-    "link": "https://4pda.to/2026/12/05/463966/issledovanie_vsyo_bolshe_lyudej_ispolzuyut_chatgpt_v_kachestve_psikhologa/",
-    "summary": "Всё больше молодых людей обращаются к чат-ботам за психологической поддержкой. Согласно новому исследованию, такой опыт связан с более выраженными симптомами тревоги и депрессии. Учёные опросили 1500 [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 11,
-    "kind": "text",
-    "msg_id": 64,
-    "sent_at": "2026-12-05T23:30:11.775322+00:00"
-  },
-  {
-    "id8": "a6071b26",
-    "hash": "a6071b26e88da351f32bd37b579941549bbd3cfef35904945aedcca0054d8e48",
-    "title": "Не бюджетный и не Pro: кому подойдёт новый планшет HUAWEI MatePad Air 2026 и для каких задач?",
-    "link": "https://4pda.to/2026/12/05/464027/ne_byudzhetnyj_i_ne_pro_komu_podojdyot_novyj_planshet_huawei_matepad_air_2026_i_dlya_kakikh_zadach/",
-    "summary": "Планшет давно перестал быть просто устройством для просмотра сериалов на диване. Но и покупать профессиональную модель ради работы с документами, творческих увлечений и развлечений необязательно. На примере [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 12,
-    "kind": "text",
-    "msg_id": 65,
-    "sent_at": "2026-12-05T23:30:11.928336+00:00"
-  },
-  {
-    "id8": "9721e917",
-    "hash": "9721e917a810675a22ad17529dbe67d519178b6c433a1f140f0b6b790214b97b",
-    "title": "Бритни Спирс запустила собственный ювелирный бренд",
-    "link": "https://www.sostav.ru/publication/britni-spirs-zapustila-sobstvennyj-yuvelirnyj-brend-89191.html",
-    "summary": "Продажи дебютной коллекции стартовали в день 45-летия артистки",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/05/preview/89191_st.jpg",
-    "chat_id": 458668130,
-    "num": 13,
-    "kind": "photo",
-    "msg_id": 66,
-    "sent_at": "2026-12-05T23:30:12.096430+00:00"
-  },
-  {
     "id8": "ea742697",
     "hash": "ea74269742e1edaaa83267d9e68b64489036f12fb479781b4549d332b0cdaf84",
     "title": "Snickers возвращается на Super Bowl после семилетнего перерыва",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 68,
     "sent_at": "2026-12-06T21:32:13.125437+00:00"
+  },
+  {
+    "id8": "0be2baea",
+    "hash": "0be2baeab70e8bec2a1f4ab2a860af717666c693fdbe5f4fe217417063169313",
+    "title": "Экс-разработчик Tinder запустил в России сервис знакомств Blume",
+    "link": "https://www.sostav.ru/publication/eks-razrabotchik-tinder-zapustil-v-rossii-servis-znakomstv-blume-89198.html",
+    "summary": "Основатель проекта рассчитывает в перспективе занять до трети российского рынка онлайн-дейтинга",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89198_st.jpg",
+    "chat_id": 458668130,
+    "num": 16,
+    "kind": "photo",
+    "msg_id": 69,
+    "sent_at": "2026-12-07T02:52:00.276606+00:00"
+  },
+  {
+    "id8": "3ff46b13",
+    "hash": "3ff46b1372b37dd8c0ce91f862df2108890cd9321bfa2d7d13bc081c16c976f0",
+    "title": "Зарубежные селлеры готовятся переносить товары на склады в России",
+    "link": "https://www.sostav.ru/publication/zarubezhnye-sellery-gotovyatsya-perenosit-tovary-na-sklady-v-rossii-89197.html",
+    "summary": "Введение НДС в размере 22% на трансграничные покупки может сделать локальное хранение выгоднее прямой доставки из-за рубежа",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89197_st.jpg",
+    "chat_id": 458668130,
+    "num": 17,
+    "kind": "photo",
+    "msg_id": 70,
+    "sent_at": "2026-12-07T02:52:01.504490+00:00"
+  },
+  {
+    "id8": "eacde17e",
+    "hash": "eacde17eccbcb3e3c94d7cda3f2a378e000b8d1b95e6de7f07b5ad40efa96aaa",
+    "title": "Mercedes-Benz сохранит заводы в Германии за счет бесплатной работы сотрудников",
+    "link": "https://www.sostav.ru/publication/mercedes-benz-sokhranit-zavody-v-germanii-za-schet-besplatnoj-raboty-sotrudnikov-89193.html",
+    "summary": "Автоконцерн переложил часть расходов на персонал",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89193_st.jpg",
+    "chat_id": 458668130,
+    "num": 18,
+    "kind": "photo",
+    "msg_id": 71,
+    "sent_at": "2026-12-07T02:52:02.081966+00:00"
   }
 ]
