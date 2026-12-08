@@ -1,31 +1,5 @@
 [
   {
-    "id8": "ea742697",
-    "hash": "ea74269742e1edaaa83267d9e68b64489036f12fb479781b4549d332b0cdaf84",
-    "title": "Snickers возвращается на Super Bowl после семилетнего перерыва",
-    "link": "https://www.sostav.ru/publication/snickers-vozvrashchaetsya-na-super-bowl-posle-semiletnego-pereryva-89196.html",
-    "summary": "Бренд продолжит развивать кампанию «Ты — не ты, когда голоден»",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89196_st.jpg",
-    "chat_id": 458668130,
-    "num": 14,
-    "kind": "photo",
-    "msg_id": 67,
-    "sent_at": "2026-12-06T21:32:10.881066+00:00"
-  },
-  {
-    "id8": "0edeff85",
-    "hash": "0edeff858fb6c33509dbde0177b40471c920305a52c45834575baf5fc7275aa8",
-    "title": "YouTube лишит ИИ-музыку доходов от подписок",
-    "link": "https://www.sostav.ru/publication/youtube-lishit-ii-muzyku-dokhodov-ot-podpisok-89194.html",
-    "summary": "Платформа меняет правила монетизации музыкального контента, созданного искусственным интеллектом",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89194_st.jpg",
-    "chat_id": 458668130,
-    "num": 15,
-    "kind": "photo",
-    "msg_id": 68,
-    "sent_at": "2026-12-06T21:32:13.125437+00:00"
-  },
-  {
     "id8": "0be2baea",
     "hash": "0be2baeab70e8bec2a1f4ab2a860af717666c693fdbe5f4fe217417063169313",
     "title": "Экс-разработчик Tinder запустил в России сервис знакомств Blume",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 71,
     "sent_at": "2026-12-07T02:52:02.081966+00:00"
+  },
+  {
+    "id8": "be1021e9",
+    "hash": "be1021e9a1e5ec1ffec8c7012a99c6b452c03a56222ad383ee50ec1fda926c77",
+    "title": "Опрос: можно ли ИИ-контент считать искусством?",
+    "link": "https://4pda.to/2026/12/07/464118/opros_mozhno_li_ii_kontent_schitat_iskusstvom/",
+    "summary": "Сгенерированный ИИ-контент захватил не только социальные сети. Steam наводнили сгенерированные игры, а на популярном южнокорейском шоу неожиданно для всех победил трек, созданный ИИ. Невольно вспоминается [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 19,
+    "kind": "text",
+    "msg_id": 72,
+    "sent_at": "2026-12-08T02:18:37.664206+00:00"
+  },
+  {
+    "id8": "96288cd4",
+    "hash": "96288cd400e4a5be4dacbfae03b72b79abc4093461c0dc41c13a840fd058cdf2",
+    "title": "Apple рассматривает создание специального раздела App Store для ИИ-агентов",
+    "link": "https://4pda.to/2026/12/07/464107/apple_rassmatrivaet_sozdanie_spetsialnogo_razdela_app_store_dlya_ii_agentov/",
+    "summary": "Apple обсуждает новый способ распространения ИИ-агентов на iPhone. По одной из рассматриваемых идей, пользователи смогут получать виртуальных помощников вместе с обычными приложениями, а Siri — обращаться [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 20,
+    "kind": "text",
+    "msg_id": 73,
+    "sent_at": "2026-12-08T02:18:37.879601+00:00"
   }
 ]
