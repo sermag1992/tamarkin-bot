@@ -1,44 +1,5 @@
 [
   {
-    "id8": "0be2baea",
-    "hash": "0be2baeab70e8bec2a1f4ab2a860af717666c693fdbe5f4fe217417063169313",
-    "title": "Экс-разработчик Tinder запустил в России сервис знакомств Blume",
-    "link": "https://www.sostav.ru/publication/eks-razrabotchik-tinder-zapustil-v-rossii-servis-znakomstv-blume-89198.html",
-    "summary": "Основатель проекта рассчитывает в перспективе занять до трети российского рынка онлайн-дейтинга",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89198_st.jpg",
-    "chat_id": 458668130,
-    "num": 16,
-    "kind": "photo",
-    "msg_id": 69,
-    "sent_at": "2026-12-07T02:52:00.276606+00:00"
-  },
-  {
-    "id8": "3ff46b13",
-    "hash": "3ff46b1372b37dd8c0ce91f862df2108890cd9321bfa2d7d13bc081c16c976f0",
-    "title": "Зарубежные селлеры готовятся переносить товары на склады в России",
-    "link": "https://www.sostav.ru/publication/zarubezhnye-sellery-gotovyatsya-perenosit-tovary-na-sklady-v-rossii-89197.html",
-    "summary": "Введение НДС в размере 22% на трансграничные покупки может сделать локальное хранение выгоднее прямой доставки из-за рубежа",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89197_st.jpg",
-    "chat_id": 458668130,
-    "num": 17,
-    "kind": "photo",
-    "msg_id": 70,
-    "sent_at": "2026-12-07T02:52:01.504490+00:00"
-  },
-  {
-    "id8": "eacde17e",
-    "hash": "eacde17eccbcb3e3c94d7cda3f2a378e000b8d1b95e6de7f07b5ad40efa96aaa",
-    "title": "Mercedes-Benz сохранит заводы в Германии за счет бесплатной работы сотрудников",
-    "link": "https://www.sostav.ru/publication/mercedes-benz-sokhranit-zavody-v-germanii-za-schet-besplatnoj-raboty-sotrudnikov-89193.html",
-    "summary": "Автоконцерн переложил часть расходов на персонал",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/06/preview/89193_st.jpg",
-    "chat_id": 458668130,
-    "num": 18,
-    "kind": "photo",
-    "msg_id": 71,
-    "sent_at": "2026-12-07T02:52:02.081966+00:00"
-  },
-  {
     "id8": "be1021e9",
     "hash": "be1021e9a1e5ec1ffec8c7012a99c6b452c03a56222ad383ee50ec1fda926c77",
     "title": "Опрос: можно ли ИИ-контент считать искусством?",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 73,
     "sent_at": "2026-12-08T02:18:37.879601+00:00"
+  },
+  {
+    "id8": "b181425a",
+    "hash": "b181425a1517f33306ca1572a1f1ee0474221ce62156fbd245d1186422342e7f",
+    "title": "Rambler&Co запустил новый рекламный GEO-продукт",
+    "link": "https://www.sostav.ru/publication/rambler-co-zapustil-novyj-reklamnyj-geo-produkt-89289.html",
+    "summary": "В пилотном проекте статья «Ленты.ру» за три дня стала источником почти трети тематических ИИ-ответов",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/08/preview/89289_st.jpg",
+    "chat_id": 458668130,
+    "num": 21,
+    "kind": "photo",
+    "msg_id": 74,
+    "sent_at": "2026-12-08T13:26:12.483030+00:00"
+  },
+  {
+    "id8": "e5711d35",
+    "hash": "e5711d35234d9437eb726f84064c13b1608aad121b88498106bd30865817f54f",
+    "title": "Юрий Колокольников и Марк Эйдельштейн прокатились по виражам с Borjomi: кейс SLAVA",
+    "link": "https://www.sostav.ru/publication/yurij-kolokolnikov-i-mark-ejdelshtejn-prokatilis-89227.html",
+    "summary": "Агентство превратило череду праздничных встреч в новогодний аттракцион, где бренд сопровождает героев на всем пути",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89227_st.jpg",
+    "chat_id": 458668130,
+    "num": 22,
+    "kind": "photo",
+    "msg_id": 75,
+    "sent_at": "2026-12-08T13:26:13.243760+00:00"
+  },
+  {
+    "id8": "57dbc2b7",
+    "hash": "57dbc2b70c0d15381df55eba3b09398167f532f0eec901052a7559ff8ce90c6d",
+    "title": "Кейс МТС — «АртВиток»: как искусство и технологии стали частью летнего досуга в Парке Горького",
+    "link": "https://www.sostav.ru/publication/kejs-mts-artvitok-kak-iskusstvo-i-tekhnologii-stali-chastyu-letnego-dosuga-v-parke-gorkogo-89275.html",
+    "summary": "Как МТС использовала интерес аудитории к искусству для решения маркетинговых задач",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/08/preview/89275_st.jpg",
+    "chat_id": 458668130,
+    "num": 23,
+    "kind": "photo",
+    "msg_id": 76,
+    "sent_at": "2026-12-08T13:26:14.131997+00:00"
   }
 ]
