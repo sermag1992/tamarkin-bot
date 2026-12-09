@@ -1,31 +1,5 @@
 [
   {
-    "id8": "be1021e9",
-    "hash": "be1021e9a1e5ec1ffec8c7012a99c6b452c03a56222ad383ee50ec1fda926c77",
-    "title": "Опрос: можно ли ИИ-контент считать искусством?",
-    "link": "https://4pda.to/2026/12/07/464118/opros_mozhno_li_ii_kontent_schitat_iskusstvom/",
-    "summary": "Сгенерированный ИИ-контент захватил не только социальные сети. Steam наводнили сгенерированные игры, а на популярном южнокорейском шоу неожиданно для всех победил трек, созданный ИИ. Невольно вспоминается [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 19,
-    "kind": "text",
-    "msg_id": 72,
-    "sent_at": "2026-12-08T02:18:37.664206+00:00"
-  },
-  {
-    "id8": "96288cd4",
-    "hash": "96288cd400e4a5be4dacbfae03b72b79abc4093461c0dc41c13a840fd058cdf2",
-    "title": "Apple рассматривает создание специального раздела App Store для ИИ-агентов",
-    "link": "https://4pda.to/2026/12/07/464107/apple_rassmatrivaet_sozdanie_spetsialnogo_razdela_app_store_dlya_ii_agentov/",
-    "summary": "Apple обсуждает новый способ распространения ИИ-агентов на iPhone. По одной из рассматриваемых идей, пользователи смогут получать виртуальных помощников вместе с обычными приложениями, а Siri — обращаться [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 20,
-    "kind": "text",
-    "msg_id": 73,
-    "sent_at": "2026-12-08T02:18:37.879601+00:00"
-  },
-  {
     "id8": "b181425a",
     "hash": "b181425a1517f33306ca1572a1f1ee0474221ce62156fbd245d1186422342e7f",
     "title": "Rambler&Co запустил новый рекламный GEO-продукт",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 76,
     "sent_at": "2026-12-08T13:26:14.131997+00:00"
+  },
+  {
+    "id8": "6377422d",
+    "hash": "6377422d62828827c7ed8da2cf12b430323987954810c72171adfff759de6c2d",
+    "title": "Кейс обновленного «Перекрёстка» в «Афимолл Сити»",
+    "link": "https://www.sostav.ru/publication/kejs-obnovl-nnogo-perekr-stka-v-afimoll-siti-89314.html",
+    "summary": "Команда проекта поделилась, как удалось создать супермаркет с фокусом на эмоции",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89314_st.jpg",
+    "chat_id": 458668130,
+    "num": 24,
+    "kind": "photo",
+    "msg_id": 77,
+    "sent_at": "2026-12-09T11:42:51.195118+00:00"
+  },
+  {
+    "id8": "94cb6d89",
+    "hash": "94cb6d890916861a9fb32d1eb22170286dd571ef998fb3f4c128b4afff92e6fa",
+    "title": "Kodak возобновит производство микрофильмов из-за спроса на защиту данных",
+    "link": "https://www.sostav.ru/publication/kodak-vozobnovit-proizvodstvo-mikrofilmov-na-fone-sprosa-na-zashchitu-dannykh-89325.html",
+    "summary": "Компания выпустит восемь видов пленки, продажи начнутся в 2027 году",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89325_st.jpg",
+    "chat_id": 458668130,
+    "num": 25,
+    "kind": "photo",
+    "msg_id": 78,
+    "sent_at": "2026-12-09T11:42:52.880971+00:00"
   }
 ]
