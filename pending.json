@@ -1,31 +1,5 @@
 [
   {
-    "id8": "6377422d",
-    "hash": "6377422d62828827c7ed8da2cf12b430323987954810c72171adfff759de6c2d",
-    "title": "Кейс обновленного «Перекрёстка» в «Афимолл Сити»",
-    "link": "https://www.sostav.ru/publication/kejs-obnovl-nnogo-perekr-stka-v-afimoll-siti-89314.html",
-    "summary": "Команда проекта поделилась, как удалось создать супермаркет с фокусом на эмоции",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89314_st.jpg",
-    "chat_id": 458668130,
-    "num": 24,
-    "kind": "photo",
-    "msg_id": 77,
-    "sent_at": "2026-12-09T11:42:51.195118+00:00"
-  },
-  {
-    "id8": "94cb6d89",
-    "hash": "94cb6d890916861a9fb32d1eb22170286dd571ef998fb3f4c128b4afff92e6fa",
-    "title": "Kodak возобновит производство микрофильмов из-за спроса на защиту данных",
-    "link": "https://www.sostav.ru/publication/kodak-vozobnovit-proizvodstvo-mikrofilmov-na-fone-sprosa-na-zashchitu-dannykh-89325.html",
-    "summary": "Компания выпустит восемь видов пленки, продажи начнутся в 2027 году",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89325_st.jpg",
-    "chat_id": 458668130,
-    "num": 25,
-    "kind": "photo",
-    "msg_id": 78,
-    "sent_at": "2026-12-09T11:42:52.880971+00:00"
-  },
-  {
     "id8": "0bd75343",
     "hash": "0bd75343aaa1daaab9b2f44c3568c6c983a970e5fbb6900b930e03f3e8c0859c",
     "title": "Yandex B2B Tech выделил ИИ-бизнес в отдельное направление",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 81,
     "sent_at": "2026-12-10T01:47:53.217780+00:00"
+  },
+  {
+    "id8": "ff81ba3d",
+    "hash": "ff81ba3dc9eaa903c565cf91164c7c0d9c10c09abe547773d282db47f7f008cc",
+    "title": "Как шутить с незнакомцами: неклишированный выход бренда в новый регион",
+    "link": "https://www.sostav.ru/publication/kak-shutit-s-neznakomtsami-neklishirovannyj-vykhod-brenda-v-novyj-region-89368.html",
+    "summary": "Как говорить с жителями нового в географии бренда города, использовать инсайты и юмор, не скатываясь в стереотипы",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/10/preview/89368_st.jpg",
+    "chat_id": 458668130,
+    "num": 29,
+    "kind": "photo",
+    "msg_id": 82,
+    "sent_at": "2026-12-10T16:01:07.421274+00:00"
+  },
+  {
+    "id8": "e845bdd5",
+    "hash": "e845bdd550d47cccc69a8e350033ee1bad3f327d683e7b658aeafb88b830a52d",
+    "title": "Один рекламный бюджет, две экономики: как ретейл-медиа влияет на прибыль сетей и брендов",
+    "link": "https://www.sostav.ru/publication/odin-reklamnyj-byudzhet-dve-ekonomiki-kak-retejl-media-vliyaet-na-pribyl-setej-i-brendov-89355.html",
+    "summary": "Почему рост продаж не гарантирует прибыль и как оценить окупаемость рекламных кампаний в ретейле",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/10/preview/89355_st.jpg",
+    "chat_id": 458668130,
+    "num": 30,
+    "kind": "photo",
+    "msg_id": 83,
+    "sent_at": "2026-12-10T16:01:09.444193+00:00"
   }
 ]
