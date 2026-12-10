@@ -1,44 +1,5 @@
 [
   {
-    "id8": "b181425a",
-    "hash": "b181425a1517f33306ca1572a1f1ee0474221ce62156fbd245d1186422342e7f",
-    "title": "Rambler&Co запустил новый рекламный GEO-продукт",
-    "link": "https://www.sostav.ru/publication/rambler-co-zapustil-novyj-reklamnyj-geo-produkt-89289.html",
-    "summary": "В пилотном проекте статья «Ленты.ру» за три дня стала источником почти трети тематических ИИ-ответов",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/08/preview/89289_st.jpg",
-    "chat_id": 458668130,
-    "num": 21,
-    "kind": "photo",
-    "msg_id": 74,
-    "sent_at": "2026-12-08T13:26:12.483030+00:00"
-  },
-  {
-    "id8": "e5711d35",
-    "hash": "e5711d35234d9437eb726f84064c13b1608aad121b88498106bd30865817f54f",
-    "title": "Юрий Колокольников и Марк Эйдельштейн прокатились по виражам с Borjomi: кейс SLAVA",
-    "link": "https://www.sostav.ru/publication/yurij-kolokolnikov-i-mark-ejdelshtejn-prokatilis-89227.html",
-    "summary": "Агентство превратило череду праздничных встреч в новогодний аттракцион, где бренд сопровождает героев на всем пути",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/07/preview/89227_st.jpg",
-    "chat_id": 458668130,
-    "num": 22,
-    "kind": "photo",
-    "msg_id": 75,
-    "sent_at": "2026-12-08T13:26:13.243760+00:00"
-  },
-  {
-    "id8": "57dbc2b7",
-    "hash": "57dbc2b70c0d15381df55eba3b09398167f532f0eec901052a7559ff8ce90c6d",
-    "title": "Кейс МТС — «АртВиток»: как искусство и технологии стали частью летнего досуга в Парке Горького",
-    "link": "https://www.sostav.ru/publication/kejs-mts-artvitok-kak-iskusstvo-i-tekhnologii-stali-chastyu-letnego-dosuga-v-parke-gorkogo-89275.html",
-    "summary": "Как МТС использовала интерес аудитории к искусству для решения маркетинговых задач",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/08/preview/89275_st.jpg",
-    "chat_id": 458668130,
-    "num": 23,
-    "kind": "photo",
-    "msg_id": 76,
-    "sent_at": "2026-12-08T13:26:14.131997+00:00"
-  },
-  {
     "id8": "6377422d",
     "hash": "6377422d62828827c7ed8da2cf12b430323987954810c72171adfff759de6c2d",
     "title": "Кейс обновленного «Перекрёстка» в «Афимолл Сити»",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 78,
     "sent_at": "2026-12-09T11:42:52.880971+00:00"
+  },
+  {
+    "id8": "0bd75343",
+    "hash": "0bd75343aaa1daaab9b2f44c3568c6c983a970e5fbb6900b930e03f3e8c0859c",
+    "title": "Yandex B2B Tech выделил ИИ-бизнес в отдельное направление",
+    "link": "https://www.sostav.ru/publication/yandex-b2b-tech-vydelit-ii-biznes-v-otdelnoe-napravlenie-89341.html",
+    "summary": "Оно получило название AI2B",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89341_st.jpg",
+    "chat_id": 458668130,
+    "num": 26,
+    "kind": "photo",
+    "msg_id": 79,
+    "sent_at": "2026-12-10T01:47:49.503055+00:00"
+  },
+  {
+    "id8": "4d546762",
+    "hash": "4d5467621708a843ad4d0c733013e5f9f4203ddcf12d0d4ad118f81693bf6c37",
+    "title": "Как сделать креатив драйвером выставочного маркетинга: кейс «Северстали» на «Металл-Экспо»",
+    "link": "https://www.sostav.ru/publication/kak-severstal-prevratila-promyshlennuyu-vystavku-v-ploshchadku-dlya-dialoga-s-raznymi-auditoriyami-89179.html",
+    "summary": "H2H-подход помог компании выйти за рамки B2B и получить охват 14 млн человек",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/04/preview/89179_st.jpg",
+    "chat_id": 458668130,
+    "num": 27,
+    "kind": "photo",
+    "msg_id": 80,
+    "sent_at": "2026-12-10T01:47:50.745421+00:00"
+  },
+  {
+    "id8": "e07264c9",
+    "hash": "e07264c98e057137aace5dc8f612fa80821d703260d0ab8e04f25e5c0417526e",
+    "title": "Маркетинг ожиданий: как бренд создает конкурента своему продукту",
+    "link": "https://www.sostav.ru/publication/marketing-ozhidanij-kak-brend-sozdaet-konkurenta-svoemu-produktu-89323.html",
+    "summary": "Концепция воображаемого конкурента, пример GTA VI и инструменты диагностики репутационных рисков",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89323_st.jpg",
+    "chat_id": 458668130,
+    "num": 28,
+    "kind": "photo",
+    "msg_id": 81,
+    "sent_at": "2026-12-10T01:47:53.217780+00:00"
   }
 ]
