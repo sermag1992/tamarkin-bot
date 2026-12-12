@@ -1,31 +1,5 @@
 [
   {
-    "id8": "ff81ba3d",
-    "hash": "ff81ba3dc9eaa903c565cf91164c7c0d9c10c09abe547773d282db47f7f008cc",
-    "title": "Как шутить с незнакомцами: неклишированный выход бренда в новый регион",
-    "link": "https://www.sostav.ru/publication/kak-shutit-s-neznakomtsami-neklishirovannyj-vykhod-brenda-v-novyj-region-89368.html",
-    "summary": "Как говорить с жителями нового в географии бренда города, использовать инсайты и юмор, не скатываясь в стереотипы",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/10/preview/89368_st.jpg",
-    "chat_id": 458668130,
-    "num": 29,
-    "kind": "photo",
-    "msg_id": 82,
-    "sent_at": "2026-12-10T16:01:07.421274+00:00"
-  },
-  {
-    "id8": "e845bdd5",
-    "hash": "e845bdd550d47cccc69a8e350033ee1bad3f327d683e7b658aeafb88b830a52d",
-    "title": "Один рекламный бюджет, две экономики: как ретейл-медиа влияет на прибыль сетей и брендов",
-    "link": "https://www.sostav.ru/publication/odin-reklamnyj-byudzhet-dve-ekonomiki-kak-retejl-media-vliyaet-na-pribyl-setej-i-brendov-89355.html",
-    "summary": "Почему рост продаж не гарантирует прибыль и как оценить окупаемость рекламных кампаний в ретейле",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/10/preview/89355_st.jpg",
-    "chat_id": 458668130,
-    "num": 30,
-    "kind": "photo",
-    "msg_id": 83,
-    "sent_at": "2026-12-10T16:01:09.444193+00:00"
-  },
-  {
     "id8": "829911d0",
     "hash": "829911d061bbec4a4c1cb7f6cdf9f6eaeae7ff57257932d99dc5c904981cc1b2",
     "title": "97% маркетологов планируют использовать ИИ в медиарекламе",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 86,
     "sent_at": "2026-12-11T08:00:49.978934+00:00"
+  },
+  {
+    "id8": "d2f078ff",
+    "hash": "d2f078ff1e157161fe5c8db727ffafd94124bb6832e96ac6c0efcdf3e94e8107",
+    "title": "Инсайды #3996: iPhone Air 3, серия HUAWEI nova 17 и OPPO Pocket",
+    "link": "https://4pda.to/2026/12/11/464337/insajdy_3996_iphone_air_3_seriya_huawei_nova_17_i_oppo_pocket/",
+    "summary": "В этом выпуске Инсайдов: Apple может отказаться от iPhone Air 3; презентация HUAWEI nova 17 откладывается; OPPO раскрыла характеристики камеры-стабилизатора Pocket. Apple может отказаться от iPhone [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 34,
+    "kind": "text",
+    "msg_id": 87,
+    "sent_at": "2026-12-12T01:25:46.760200+00:00"
+  },
+  {
+    "id8": "dcb5603c",
+    "hash": "dcb5603c618b8f1da5fc3a1e4b86e6b05f498cc3c5b79585cd23610889374c91",
+    "title": "Арт-коллаборация как бизнес-инструмент: что компании хотят от искусства",
+    "link": "https://www.sostav.ru/publication/art-kollaboratsiya-kak-biznes-instrument-chto-kompanii-khotyat-ot-iskusstva-89414.html",
+    "summary": "Какие задачи решают коллаборации с искусством, как оценивать эффективность и превращать проекты в долгосрочный инструмент",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89414_st.jpg",
+    "chat_id": 458668130,
+    "num": 35,
+    "kind": "photo",
+    "msg_id": 88,
+    "sent_at": "2026-12-12T01:25:46.950732+00:00"
   }
 ]
