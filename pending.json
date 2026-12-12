@@ -1,44 +1,5 @@
 [
   {
-    "id8": "829911d0",
-    "hash": "829911d061bbec4a4c1cb7f6cdf9f6eaeae7ff57257932d99dc5c904981cc1b2",
-    "title": "97% маркетологов планируют использовать ИИ в медиарекламе",
-    "link": "https://www.sostav.ru/publication/97-marketologov-planiruyut-ispolzovat-ii-v-mediareklame-89387.html",
-    "summary": "Однако внедрение технологии в отдельные рекламные процессы пока остается неравномерным",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89387_st.jpg",
-    "chat_id": 458668130,
-    "num": 31,
-    "kind": "photo",
-    "msg_id": 84,
-    "sent_at": "2026-12-11T08:00:47.526341+00:00"
-  },
-  {
-    "id8": "26fef133",
-    "hash": "26fef133c80d7390a8ac4b4da4ad27154b695113d7e2373d280a0ce8cbbce657",
-    "title": "АРИР создала комитет по финтех-медиа и обновила руководящий состав",
-    "link": "https://www.sostav.ru/publication/arir-sozdala-komitet-po-fintekh-media-i-obnovila-rukovodyashchij-sostav-89386.html",
-    "summary": "Комитет возглавят представители «Альфа-Банка» и «Т-Банка», президентом ассоциации переизбран Борис Омельницкий",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89386_st.jpg",
-    "chat_id": 458668130,
-    "num": 32,
-    "kind": "photo",
-    "msg_id": 85,
-    "sent_at": "2026-12-11T08:00:48.175513+00:00"
-  },
-  {
-    "id8": "64e1136c",
-    "hash": "64e1136cbde7787e2012e0da5484e2f232e6b40f1b920a401b11858d40349f46",
-    "title": "95% владельцев и руководителей компаний, использующих ИИ-помощников, довольны их работой",
-    "link": "https://www.sostav.ru/publication/95-kompanij-dovolny-ispolzovaniem-ii-pomoshchnikov-89385.html",
-    "summary": "Респонденты отмечают снижение нагрузки на сотрудников и ускорение выполнения задач",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89385_st.jpg",
-    "chat_id": 458668130,
-    "num": 33,
-    "kind": "photo",
-    "msg_id": 86,
-    "sent_at": "2026-12-11T08:00:49.978934+00:00"
-  },
-  {
     "id8": "d2f078ff",
     "hash": "d2f078ff1e157161fe5c8db727ffafd94124bb6832e96ac6c0efcdf3e94e8107",
     "title": "Инсайды #3996: iPhone Air 3, серия HUAWEI nova 17 и OPPO Pocket",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 88,
     "sent_at": "2026-12-12T01:25:46.950732+00:00"
+  },
+  {
+    "id8": "92d65c88",
+    "hash": "92d65c884019d97c19dbbf6bec23f595f01db8596924837846ed9bddce4d5d32",
+    "title": "В Париже установили елку без иголок в поддержку лазерной эпиляции",
+    "link": "https://www.sostav.ru/publication/v-parizhe-ustanovili-elku-bez-igolok-v-podderzhku-lazernoj-epilyatsii-89419.html",
+    "summary": "Компания придумала необычный способ привлечь мужскую аудиторию",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/12/preview/89419_st.jpg",
+    "chat_id": 458668130,
+    "num": 36,
+    "kind": "photo",
+    "msg_id": 89,
+    "sent_at": "2026-12-12T15:45:04.851566+00:00"
+  },
+  {
+    "id8": "13d433ad",
+    "hash": "13d433ad3f79edd12965534adba341c9115b22335ab9736489aedbd24c4644d4",
+    "title": "OpenAI закрепилась в Китае ради новых гаджетов",
+    "link": "https://www.sostav.ru/publication/openai-zakrepilas-v-kitae-radi-novykh-gadzhetov-89415.html",
+    "summary": "Американская компания зарегистрировала первую дочку в материковом Китае",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89415_st.jpg",
+    "chat_id": 458668130,
+    "num": 37,
+    "kind": "photo",
+    "msg_id": 90,
+    "sent_at": "2026-12-12T15:45:07.701499+00:00"
+  },
+  {
+    "id8": "68519540",
+    "hash": "685195406201dda61e852998ee4249e20c5756e338f854f59b8f0ea384a240fe",
+    "title": "OpenAI представила GPT-6.3 Astra с поддержкой анализа видео и аудио",
+    "link": "https://4pda.to/2026/12/12/464372/openai_predstavila_gpt_6_3_astra_s_podderzhkoj_analiza_video_i_audio/",
+    "summary": "OpenAI выпустила GPT-6.3 Astra — новую флагманскую модель, рассчитанную на сложные профессиональные задачи. Компания заявляет, что она лучше справляется с программированием, дизайном и инженерными проектами, [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 38,
+    "kind": "text",
+    "msg_id": 91,
+    "sent_at": "2026-12-12T15:45:09.949594+00:00"
   }
 ]
