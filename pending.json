@@ -1,31 +1,5 @@
 [
   {
-    "id8": "d2f078ff",
-    "hash": "d2f078ff1e157161fe5c8db727ffafd94124bb6832e96ac6c0efcdf3e94e8107",
-    "title": "Инсайды #3996: iPhone Air 3, серия HUAWEI nova 17 и OPPO Pocket",
-    "link": "https://4pda.to/2026/12/11/464337/insajdy_3996_iphone_air_3_seriya_huawei_nova_17_i_oppo_pocket/",
-    "summary": "В этом выпуске Инсайдов: Apple может отказаться от iPhone Air 3; презентация HUAWEI nova 17 откладывается; OPPO раскрыла характеристики камеры-стабилизатора Pocket. Apple может отказаться от iPhone [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 34,
-    "kind": "text",
-    "msg_id": 87,
-    "sent_at": "2026-12-12T01:25:46.760200+00:00"
-  },
-  {
-    "id8": "dcb5603c",
-    "hash": "dcb5603c618b8f1da5fc3a1e4b86e6b05f498cc3c5b79585cd23610889374c91",
-    "title": "Арт-коллаборация как бизнес-инструмент: что компании хотят от искусства",
-    "link": "https://www.sostav.ru/publication/art-kollaboratsiya-kak-biznes-instrument-chto-kompanii-khotyat-ot-iskusstva-89414.html",
-    "summary": "Какие задачи решают коллаборации с искусством, как оценивать эффективность и превращать проекты в долгосрочный инструмент",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/11/preview/89414_st.jpg",
-    "chat_id": 458668130,
-    "num": 35,
-    "kind": "photo",
-    "msg_id": 88,
-    "sent_at": "2026-12-12T01:25:46.950732+00:00"
-  },
-  {
     "id8": "92d65c88",
     "hash": "92d65c884019d97c19dbbf6bec23f595f01db8596924837846ed9bddce4d5d32",
     "title": "В Париже установили елку без иголок в поддержку лазерной эпиляции",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 91,
     "sent_at": "2026-12-12T15:45:09.949594+00:00"
+  },
+  {
+    "id8": "efc83442",
+    "hash": "efc8344240eae6be71277be046b142d5a9e38d1ad2749520194ef248b1e663f6",
+    "title": "Нейроимплант DeepAxtiv уменьшает симптомы депрессии",
+    "link": "https://4pda.to/2026/12/13/464137/nejroimplant_deepaxtiv_umenshaet_simptomy_depressii/",
+    "summary": "Китайские учёные испытали мозговой имплант DeepAxtiv для лечения тяжёлой депрессии, которая не поддаётся обычной терапии. Все шесть участников тестов показали значительное улучшение в течение первых восьми [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 39,
+    "kind": "text",
+    "msg_id": 92,
+    "sent_at": "2026-12-13T06:08:04.750637+00:00"
+  },
+  {
+    "id8": "f19c4e09",
+    "hash": "f19c4e0993bdccee8de720e16309d8422f9dfa7d6b80d39fc6c535d40f66e0c0",
+    "title": "В Китае показали экраноплан Haiyan с футуристичным дизайном",
+    "link": "https://4pda.to/2026/12/12/464301/v_kitae_pokazali_ekranoplan_haiyan_s_futuristichnym_dizajnom/",
+    "summary": "На авиасалоне Airshow China показали Haiyan — небольшой экраноплан, который способен лететь всего в нескольких метрах над водой. По конструкции он напоминает гибрид самолёта и катера. Разработчики рассчитывают [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 40,
+    "kind": "text",
+    "msg_id": 93,
+    "sent_at": "2026-12-13T06:08:05.074300+00:00"
   }
 ]
