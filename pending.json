@@ -1,44 +1,5 @@
 [
   {
-    "id8": "483b7fca",
-    "hash": "483b7fcaf71b6c1a9e1fb6292496d68d05e2688a08d9797cbc5839493d71cb2c",
-    "title": "Санта-Клаус пересел с оленьей упряжки на электрогрузовик Mercedes",
-    "link": "https://4pda.to/2026/12/13/464200/santa_klaus_peresel_s_olenej_upryazhki_na_elektrogruzovik_mercedes/",
-    "summary": "В этом году Санта-Клаус решил дать отдых своим оленям и пересел на электрический грузовик Mercedes-Benz eActros 600. Компания превратила тягач в праздничные сани и отправила его в тур по Германии. Проект [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 41,
-    "kind": "text",
-    "msg_id": 94,
-    "sent_at": "2026-12-13T21:21:03.944819+00:00"
-  },
-  {
-    "id8": "3516b745",
-    "hash": "3516b745b9917a75b64ed7ea611a4f911f8a628ba785ec84bfccad3d7facd1c1",
-    "title": "Глава Ferrari назвал неожиданную причину негативной реакции на первый электрокар бренда",
-    "link": "https://4pda.to/2026/12/13/464202/glava_ferrari_nazval_neozhidannuyu_prichinu_negativnoj_reaktsii_na_pervyj_elektrokar_brenda/",
-    "summary": "Дебютный электрокар Ferrari был встречен далеко не лучшим образом, а многие и вовсе раскритиковали Luce за отсутствие какой-либо связи с машинами итальянского бренда. В основном претензии были связаны [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 42,
-    "kind": "text",
-    "msg_id": 95,
-    "sent_at": "2026-12-13T21:21:04.164597+00:00"
-  },
-  {
-    "id8": "0431c3f7",
-    "hash": "0431c3f7e53bdd5e25d3f319a59103ce9b7d256a6c2fdf3d2b6927a13fd351a0",
-    "title": "Турецкий бренд превратил упаковку от сладостей в игрушку для кошек",
-    "link": "https://www.sostav.ru/publication/turetskij-brend-prevratil-upakovku-ot-sladostej-v-igrushku-dlya-koshek-89425.html",
-    "summary": "Кошки часто предпочитают обычные шуршащие обертки дорогим покупным игрушкам",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/13/preview/89425_st.jpg",
-    "chat_id": 458668130,
-    "num": 43,
-    "kind": "photo",
-    "msg_id": 96,
-    "sent_at": "2026-12-13T21:21:04.367321+00:00"
-  },
-  {
     "id8": "e2e39e66",
     "hash": "e2e39e66a7843a88a5b927c7e33b1ff1f7939ce6c91d0832ffb4acaa457aa364",
     "title": "Результаты стратегии Sloyka и Ozon Travel: 1,5 года на 9 площадках",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 98,
     "sent_at": "2026-12-14T09:34:15.647561+00:00"
+  },
+  {
+    "id8": "acb61feb",
+    "hash": "acb61feb5403b00f4d601d7bcf495b6ece0c92f4d8ebc8f141f817640591f6ed",
+    "title": "Nvidia инвестировала в Perplexity",
+    "link": "https://www.sostav.ru/publication/nvidia-investirovala-v-perplexity-89477.html",
+    "summary": "Новая оценка компании на 75% превысила прошлогоднюю",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89477_st.jpg",
+    "chat_id": 458668130,
+    "num": 46,
+    "kind": "photo",
+    "msg_id": 99,
+    "sent_at": "2026-12-15T07:01:01.581891+00:00"
+  },
+  {
+    "id8": "0ffa7ad7",
+    "hash": "0ffa7ad700782cc1980e500e89d7cadece30a303ca7b373ed996b7acdc661913",
+    "title": "Nissan допустил возвращение на российский рынок",
+    "link": "https://www.sostav.ru/publication/nissan-dopustila-vozvrashchenie-na-rossijskij-rynok-89476.html",
+    "summary": "Президент компании заявил, что автопроизводитель хотел бы вновь присутствовать в России",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89476_st.jpg",
+    "chat_id": 458668130,
+    "num": 47,
+    "kind": "photo",
+    "msg_id": 100,
+    "sent_at": "2026-12-15T07:01:03.252835+00:00"
+  },
+  {
+    "id8": "6272c1f6",
+    "hash": "6272c1f65db6f9452e30c281bb80599280a83ab19ec67ecc87e68115d637ae15",
+    "title": "Рынок секонд-хенда в России продолжает расти",
+    "link": "https://www.sostav.ru/publication/rynok-sekond-khenda-v-rossii-prodolzhaet-rasti-89472.html",
+    "summary": "Объем ресейла одежды и обуви в России по итогам 2026 года может достичь 280 млрд рублей",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89472_st.jpg",
+    "chat_id": 458668130,
+    "num": 48,
+    "kind": "photo",
+    "msg_id": 101,
+    "sent_at": "2026-12-15T07:01:04.035453+00:00"
   }
 ]
