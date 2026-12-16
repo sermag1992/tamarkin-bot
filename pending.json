@@ -1,44 +1,5 @@
 [
   {
-    "id8": "acb61feb",
-    "hash": "acb61feb5403b00f4d601d7bcf495b6ece0c92f4d8ebc8f141f817640591f6ed",
-    "title": "Nvidia инвестировала в Perplexity",
-    "link": "https://www.sostav.ru/publication/nvidia-investirovala-v-perplexity-89477.html",
-    "summary": "Новая оценка компании на 75% превысила прошлогоднюю",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89477_st.jpg",
-    "chat_id": 458668130,
-    "num": 46,
-    "kind": "photo",
-    "msg_id": 99,
-    "sent_at": "2026-12-15T07:01:01.581891+00:00"
-  },
-  {
-    "id8": "0ffa7ad7",
-    "hash": "0ffa7ad700782cc1980e500e89d7cadece30a303ca7b373ed996b7acdc661913",
-    "title": "Nissan допустил возвращение на российский рынок",
-    "link": "https://www.sostav.ru/publication/nissan-dopustila-vozvrashchenie-na-rossijskij-rynok-89476.html",
-    "summary": "Президент компании заявил, что автопроизводитель хотел бы вновь присутствовать в России",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89476_st.jpg",
-    "chat_id": 458668130,
-    "num": 47,
-    "kind": "photo",
-    "msg_id": 100,
-    "sent_at": "2026-12-15T07:01:03.252835+00:00"
-  },
-  {
-    "id8": "6272c1f6",
-    "hash": "6272c1f65db6f9452e30c281bb80599280a83ab19ec67ecc87e68115d637ae15",
-    "title": "Рынок секонд-хенда в России продолжает расти",
-    "link": "https://www.sostav.ru/publication/rynok-sekond-khenda-v-rossii-prodolzhaet-rasti-89472.html",
-    "summary": "Объем ресейла одежды и обуви в России по итогам 2026 года может достичь 280 млрд рублей",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/15/preview/89472_st.jpg",
-    "chat_id": 458668130,
-    "num": 48,
-    "kind": "photo",
-    "msg_id": 101,
-    "sent_at": "2026-12-15T07:01:04.035453+00:00"
-  },
-  {
     "id8": "259be0b3",
     "hash": "259be0b31f0a9be0f451ee6a402b16bb1fd4fee5fb592bc8410499e53aec7285",
     "title": "Владелец «Фарингосепта» купил американскую Organon",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 103,
     "sent_at": "2026-12-16T02:54:58.826633+00:00"
+  },
+  {
+    "id8": "cbb29d5a",
+    "hash": "cbb29d5a605013adae80d24ecb73e18581b6664a979a9d19f7dba5d59b364c9a",
+    "title": "UGC-конвейер: чем брендам грозит тиражирование одинаковых рекламных сценариев",
+    "link": "https://www.sostav.ru/publication/ugc-konvejer-chem-brendam-grozit-tirazhirovanie-odinakovykh-reklamnykh-stsenariev-89338.html",
+    "summary": "Чем опасно для брендов копирование одинаковых рекламных сюжетов",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89338_st.jpg",
+    "chat_id": 458668130,
+    "num": 51,
+    "kind": "photo",
+    "msg_id": 104,
+    "sent_at": "2026-12-16T13:47:34.926739+00:00"
+  },
+  {
+    "id8": "e133c872",
+    "hash": "e133c872400d1adf87e0bdf1b28f12fa4c2058012794360ded45a717e669d33e",
+    "title": "ИИ возглавил список навыков будущего для предпринимателей и сотрудников",
+    "link": "https://www.sostav.ru/publication/ii-vozglavil-spisok-navykov-budushchego-dlya-predprinimatelej-i-sotrudnikov-89542.html",
+    "summary": "Также в топ навыков вошли цифровая и финансовая грамотность",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/16/preview/89542_st.jpg",
+    "chat_id": 458668130,
+    "num": 52,
+    "kind": "photo",
+    "msg_id": 105,
+    "sent_at": "2026-12-16T13:47:39.334871+00:00"
+  },
+  {
+    "id8": "50048dc2",
+    "hash": "50048dc29be356f863f377d265c7d695f1276821554196aab8c77b5cecd1dafd",
+    "title": "Более трети опрошенных в России водителей допускают покупку нового авто в ближайшее время",
+    "link": "https://www.sostav.ru/publication/40-oproshennykh-voditelej-v-rossii-rassmatrivayut-pokupku-novogo-avto-v-blizhajshem-budushchem-89539.html",
+    "summary": "На активном этапе выбора находится только половина потенциальных покупателей",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/16/preview/89539_st.jpg",
+    "chat_id": 458668130,
+    "num": 53,
+    "kind": "photo",
+    "msg_id": 106,
+    "sent_at": "2026-12-16T13:47:39.873216+00:00"
   }
 ]
