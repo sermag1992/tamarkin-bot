@@ -1,44 +1,5 @@
 [
   {
-    "id8": "cbb29d5a",
-    "hash": "cbb29d5a605013adae80d24ecb73e18581b6664a979a9d19f7dba5d59b364c9a",
-    "title": "UGC-конвейер: чем брендам грозит тиражирование одинаковых рекламных сценариев",
-    "link": "https://www.sostav.ru/publication/ugc-konvejer-chem-brendam-grozit-tirazhirovanie-odinakovykh-reklamnykh-stsenariev-89338.html",
-    "summary": "Чем опасно для брендов копирование одинаковых рекламных сюжетов",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/09/preview/89338_st.jpg",
-    "chat_id": 458668130,
-    "num": 51,
-    "kind": "photo",
-    "msg_id": 104,
-    "sent_at": "2026-12-16T13:47:34.926739+00:00"
-  },
-  {
-    "id8": "e133c872",
-    "hash": "e133c872400d1adf87e0bdf1b28f12fa4c2058012794360ded45a717e669d33e",
-    "title": "ИИ возглавил список навыков будущего для предпринимателей и сотрудников",
-    "link": "https://www.sostav.ru/publication/ii-vozglavil-spisok-navykov-budushchego-dlya-predprinimatelej-i-sotrudnikov-89542.html",
-    "summary": "Также в топ навыков вошли цифровая и финансовая грамотность",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/16/preview/89542_st.jpg",
-    "chat_id": 458668130,
-    "num": 52,
-    "kind": "photo",
-    "msg_id": 105,
-    "sent_at": "2026-12-16T13:47:39.334871+00:00"
-  },
-  {
-    "id8": "50048dc2",
-    "hash": "50048dc29be356f863f377d265c7d695f1276821554196aab8c77b5cecd1dafd",
-    "title": "Более трети опрошенных в России водителей допускают покупку нового авто в ближайшее время",
-    "link": "https://www.sostav.ru/publication/40-oproshennykh-voditelej-v-rossii-rassmatrivayut-pokupku-novogo-avto-v-blizhajshem-budushchem-89539.html",
-    "summary": "На активном этапе выбора находится только половина потенциальных покупателей",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/16/preview/89539_st.jpg",
-    "chat_id": 458668130,
-    "num": 53,
-    "kind": "photo",
-    "msg_id": 106,
-    "sent_at": "2026-12-16T13:47:39.873216+00:00"
-  },
-  {
     "id8": "fb990001",
     "hash": "fb9900014d993ef341215688066b14bbc3e7ed9c173cfea3de64b65e2f4ca476",
     "title": "«Авито Реклама» добавила инструменты для настройки кампаний по действиям на сайтах",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 108,
     "sent_at": "2026-12-17T08:37:23.953562+00:00"
+  },
+  {
+    "id8": "4eb38301",
+    "hash": "4eb383014384d27f87e46ca2c0183eac826c6794edaa680f407632fae948c743",
+    "title": "Подборка тендеров: «Лента», Ozon, «СберМаркетинг» и другие",
+    "link": "https://www.sostav.ru/publication/podborka-tenderov-magnit-ozon-sbermarketing-i-drugie-89562.html",
+    "summary": "Сроки подачи заявок завершаются 22 декабря 2026 года — 29 января 2027 года",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89562_st.jpg",
+    "chat_id": 458668130,
+    "num": 56,
+    "kind": "photo",
+    "msg_id": 109,
+    "sent_at": "2026-12-17T15:21:17.047163+00:00"
+  },
+  {
+    "id8": "35d6e945",
+    "hash": "35d6e9450111de7e6cbe34221c12f1a7d25b42a1c919b64284e2c564a24302f4",
+    "title": "Госдума приняла закон о популяризации образа многодетной семьи в рекламе",
+    "link": "https://www.sostav.ru/publication/gosduma-prinyala-zakon-o-populyarizatsii-obraza-mnogodetnoj-semi-v-reklame-89583.html",
+    "summary": "Объединения участников рекламного рынка смогут устанавливать правила использования семейных образов",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89583_st.jpg",
+    "chat_id": 458668130,
+    "num": 57,
+    "kind": "photo",
+    "msg_id": 110,
+    "sent_at": "2026-12-17T15:21:20.241627+00:00"
+  },
+  {
+    "id8": "ae989a76",
+    "hash": "ae989a768a3326ed3b21c7a0b8ef22a5b752b1db4441b33d16e4566a1e93ec52",
+    "title": "ИИ-ассистент Ави стал доступен для 35 млн пользователей «Авито»",
+    "link": "https://www.sostav.ru/publication/ii-assistent-avi-stal-dostupen-dlya-35-mln-polzovatelej-avito-89582.html",
+    "summary": "За год тестирования число сделок среди активных пользователей выросло на 1,4%",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89582_st.jpg",
+    "chat_id": 458668130,
+    "num": 58,
+    "kind": "photo",
+    "msg_id": 111,
+    "sent_at": "2026-12-17T15:21:21.172094+00:00"
   }
 ]
