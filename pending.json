@@ -1,31 +1,5 @@
 [
   {
-    "id8": "259be0b3",
-    "hash": "259be0b31f0a9be0f451ee6a402b16bb1fd4fee5fb592bc8410499e53aec7285",
-    "title": "Владелец «Фарингосепта» купил американскую Organon",
-    "link": "https://www.sostav.ru/publication/vladelets-faringosepta-kupil-amerikanskuyu-organon-89511.html",
-    "summary": "Общая оценка бизнеса достигла $11,75 млрд",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/16/preview/89511_st.jpg",
-    "chat_id": 458668130,
-    "num": 49,
-    "kind": "photo",
-    "msg_id": 102,
-    "sent_at": "2026-12-16T02:54:55.681497+00:00"
-  },
-  {
-    "id8": "6205b1a9",
-    "hash": "6205b1a9361c1aecf11dfaec8d8411c5b20f780fd6d22edfa800a1178ecc7f3b",
-    "title": "Шведская SAT представила виниловый проигрыватель стоимостью почти 32 000 000 рублей",
-    "link": "https://4pda.to/2026/12/15/464452/shvedskaya_sat_predstavila_vinilovyj_proigryvatel_stoimostyu_pochti_32_000_000_rublej/",
-    "summary": "Шведская компания SAT представила новый референсный проигрыватель виниловых пластинок — XD2. Особенность новинки, ставшей продолжением модели XD1 2020 года, заключается в использовании активной системы [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 50,
-    "kind": "text",
-    "msg_id": 103,
-    "sent_at": "2026-12-16T02:54:58.826633+00:00"
-  },
-  {
     "id8": "cbb29d5a",
     "hash": "cbb29d5a605013adae80d24ecb73e18581b6664a979a9d19f7dba5d59b364c9a",
     "title": "UGC-конвейер: чем брендам грозит тиражирование одинаковых рекламных сценариев",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 106,
     "sent_at": "2026-12-16T13:47:39.873216+00:00"
+  },
+  {
+    "id8": "fb990001",
+    "hash": "fb9900014d993ef341215688066b14bbc3e7ed9c173cfea3de64b65e2f4ca476",
+    "title": "«Авито Реклама» добавила инструменты для настройки кампаний по действиям на сайтах",
+    "link": "https://www.sostav.ru/publication/avito-reklama-dobavila-instrumenty-dlya-nastrojki-kampanij-po-dejstviyam-na-sajtakh-89561.html",
+    "summary": "Рекламодатели смогут учитывать до 10 промежуточных шагов пользователей",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89561_st.jpg",
+    "chat_id": 458668130,
+    "num": 54,
+    "kind": "photo",
+    "msg_id": 107,
+    "sent_at": "2026-12-17T08:37:20.276676+00:00"
+  },
+  {
+    "id8": "d2927fb5",
+    "hash": "d2927fb5a6c87701a527f5d2dd74124fa16b06686b2e15e7852dac91efec8750",
+    "title": "Omnicom Media стала крупнейшей медиагруппой в мире по объему бизнеса",
+    "link": "https://www.sostav.ru/publication/omnicom-media-stala-krupnejshej-mediagruppoj-v-mire-po-obemu-biznesa-89559.html",
+    "summary": "Объем бизнеса объединенной группы достигнет $76,9 млрд",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89559_st.jpg",
+    "chat_id": 458668130,
+    "num": 55,
+    "kind": "photo",
+    "msg_id": 108,
+    "sent_at": "2026-12-17T08:37:23.953562+00:00"
   }
 ]
