@@ -1,44 +1,5 @@
 [
   {
-    "id8": "4eb38301",
-    "hash": "4eb383014384d27f87e46ca2c0183eac826c6794edaa680f407632fae948c743",
-    "title": "Подборка тендеров: «Лента», Ozon, «СберМаркетинг» и другие",
-    "link": "https://www.sostav.ru/publication/podborka-tenderov-magnit-ozon-sbermarketing-i-drugie-89562.html",
-    "summary": "Сроки подачи заявок завершаются 22 декабря 2026 года — 29 января 2027 года",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89562_st.jpg",
-    "chat_id": 458668130,
-    "num": 56,
-    "kind": "photo",
-    "msg_id": 109,
-    "sent_at": "2026-12-17T15:21:17.047163+00:00"
-  },
-  {
-    "id8": "35d6e945",
-    "hash": "35d6e9450111de7e6cbe34221c12f1a7d25b42a1c919b64284e2c564a24302f4",
-    "title": "Госдума приняла закон о популяризации образа многодетной семьи в рекламе",
-    "link": "https://www.sostav.ru/publication/gosduma-prinyala-zakon-o-populyarizatsii-obraza-mnogodetnoj-semi-v-reklame-89583.html",
-    "summary": "Объединения участников рекламного рынка смогут устанавливать правила использования семейных образов",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89583_st.jpg",
-    "chat_id": 458668130,
-    "num": 57,
-    "kind": "photo",
-    "msg_id": 110,
-    "sent_at": "2026-12-17T15:21:20.241627+00:00"
-  },
-  {
-    "id8": "ae989a76",
-    "hash": "ae989a768a3326ed3b21c7a0b8ef22a5b752b1db4441b33d16e4566a1e93ec52",
-    "title": "ИИ-ассистент Ави стал доступен для 35 млн пользователей «Авито»",
-    "link": "https://www.sostav.ru/publication/ii-assistent-avi-stal-dostupen-dlya-35-mln-polzovatelej-avito-89582.html",
-    "summary": "За год тестирования число сделок среди активных пользователей выросло на 1,4%",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89582_st.jpg",
-    "chat_id": 458668130,
-    "num": 58,
-    "kind": "photo",
-    "msg_id": 111,
-    "sent_at": "2026-12-17T15:21:21.172094+00:00"
-  },
-  {
     "id8": "a52284ca",
     "hash": "a52284ca9b4e85510b5bd5ab090af5ea7cabbf54730317698c3021c957224dbc",
     "title": "Depot вошло в топ-20 мирового рейтинга Pentawards",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 113,
     "sent_at": "2026-12-18T14:57:23.030523+00:00"
+  },
+  {
+    "id8": "c353b6be",
+    "hash": "c353b6be6c1b746beb2c996d4888cc5bbf4a32b848aa243f3e5696b87a01c641",
+    "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году",
+    "link": "https://www.sostav.ru/publication/eksperty-rasskazali-kakimi-metrikami-budut-izmeryat-piar-v-2027-godu-89624.html",
+    "summary": "Каждый пятый — публикации и упоминания",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89624_st.jpg",
+    "chat_id": 458668130,
+    "num": 61,
+    "kind": "photo",
+    "msg_id": 114,
+    "sent_at": "2026-12-18T19:23:21.523227+00:00"
+  },
+  {
+    "id8": "fcb60bc7",
+    "hash": "fcb60bc7eed91eeddbeeddf7cc267e769f796be5a1c10513c365dc34d64ea250",
+    "title": "Как превратить супермаркет в площадку для реалити-шоу: кейс «Перекрёстка» и Андрея Кокошки",
+    "link": "https://www.sostav.ru/publication/kejs-perekr-stka-i-andreya-kokoshki-89619.html",
+    "summary": "17 участников, 1 миллион рублей, 5 дней и один супермаркет — что осталось за кадром шоу «Агентство насилия»",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89619_st.jpg",
+    "chat_id": 458668130,
+    "num": 62,
+    "kind": "photo",
+    "msg_id": 115,
+    "sent_at": "2026-12-18T19:23:26.691416+00:00"
+  },
+  {
+    "id8": "0e254c99",
+    "hash": "0e254c990bbc226d328f11b14b3b894054db70dd74f93b63f578fe678c76b390",
+    "title": "Retroid показала дизайн новой игровой консоли Pocket Flip 3",
+    "link": "https://4pda.to/2026/12/18/464626/retroid_pokazala_dizajn_novoj_igrovoj_konsoli_pocket_flip_3/",
+    "summary": "Компания Retroid готовит к выходу новое поколение портативной игровой консоли — Pocket Flip 3. В преддверии этого события производитель подтвердил скорый выход новинки и опубликовал первое её изображение, [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 63,
+    "kind": "text",
+    "msg_id": 116,
+    "sent_at": "2026-12-18T19:23:27.386008+00:00"
   }
 ]
