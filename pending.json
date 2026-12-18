@@ -1,31 +1,5 @@
 [
   {
-    "id8": "fb990001",
-    "hash": "fb9900014d993ef341215688066b14bbc3e7ed9c173cfea3de64b65e2f4ca476",
-    "title": "«Авито Реклама» добавила инструменты для настройки кампаний по действиям на сайтах",
-    "link": "https://www.sostav.ru/publication/avito-reklama-dobavila-instrumenty-dlya-nastrojki-kampanij-po-dejstviyam-na-sajtakh-89561.html",
-    "summary": "Рекламодатели смогут учитывать до 10 промежуточных шагов пользователей",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89561_st.jpg",
-    "chat_id": 458668130,
-    "num": 54,
-    "kind": "photo",
-    "msg_id": 107,
-    "sent_at": "2026-12-17T08:37:20.276676+00:00"
-  },
-  {
-    "id8": "d2927fb5",
-    "hash": "d2927fb5a6c87701a527f5d2dd74124fa16b06686b2e15e7852dac91efec8750",
-    "title": "Omnicom Media стала крупнейшей медиагруппой в мире по объему бизнеса",
-    "link": "https://www.sostav.ru/publication/omnicom-media-stala-krupnejshej-mediagruppoj-v-mire-po-obemu-biznesa-89559.html",
-    "summary": "Объем бизнеса объединенной группы достигнет $76,9 млрд",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/17/preview/89559_st.jpg",
-    "chat_id": 458668130,
-    "num": 55,
-    "kind": "photo",
-    "msg_id": 108,
-    "sent_at": "2026-12-17T08:37:23.953562+00:00"
-  },
-  {
     "id8": "4eb38301",
     "hash": "4eb383014384d27f87e46ca2c0183eac826c6794edaa680f407632fae948c743",
     "title": "Подборка тендеров: «Лента», Ozon, «СберМаркетинг» и другие",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 111,
     "sent_at": "2026-12-17T15:21:21.172094+00:00"
+  },
+  {
+    "id8": "a52284ca",
+    "hash": "a52284ca9b4e85510b5bd5ab090af5ea7cabbf54730317698c3021c957224dbc",
+    "title": "Depot вошло в топ-20 мирового рейтинга Pentawards",
+    "link": "https://www.sostav.ru/publication/depot-voshlo-v-top-20-mirovogo-rejtinga-pentawards-89622.html",
+    "summary": "Агентство заняло 20-е место в общем рейтинге, а два российских вуза вошли в студенческий топ-10 конкурса",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89622_st.jpg",
+    "chat_id": 458668130,
+    "num": 59,
+    "kind": "photo",
+    "msg_id": 112,
+    "sent_at": "2026-12-18T14:57:19.932448+00:00"
+  },
+  {
+    "id8": "d91c7262",
+    "hash": "d91c7262eb3cb05f0a63becef70a525397ce2eec4511706c2ffe907de8be11d9",
+    "title": "Экс-канцлер Германии Герхард Шредер ушел из набсовета «Гиперглобуса»",
+    "link": "https://www.sostav.ru/publication/eks-kantsler-germanii-gerkhard-shreder-pokinet-nabsovet-giperglobusa-89621.html",
+    "summary": "В компании объяснили решение изменением правовых условий в Евросоюзе",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89621_st.jpg",
+    "chat_id": 458668130,
+    "num": 60,
+    "kind": "photo",
+    "msg_id": 113,
+    "sent_at": "2026-12-18T14:57:23.030523+00:00"
   }
 ]
