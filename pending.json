@@ -1,44 +1,5 @@
 [
   {
-    "id8": "c353b6be",
-    "hash": "c353b6be6c1b746beb2c996d4888cc5bbf4a32b848aa243f3e5696b87a01c641",
-    "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году",
-    "link": "https://www.sostav.ru/publication/eksperty-rasskazali-kakimi-metrikami-budut-izmeryat-piar-v-2027-godu-89624.html",
-    "summary": "Каждый пятый — публикации и упоминания",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89624_st.jpg",
-    "chat_id": 458668130,
-    "num": 61,
-    "kind": "photo",
-    "msg_id": 114,
-    "sent_at": "2026-12-18T19:23:21.523227+00:00"
-  },
-  {
-    "id8": "fcb60bc7",
-    "hash": "fcb60bc7eed91eeddbeeddf7cc267e769f796be5a1c10513c365dc34d64ea250",
-    "title": "Как превратить супермаркет в площадку для реалити-шоу: кейс «Перекрёстка» и Андрея Кокошки",
-    "link": "https://www.sostav.ru/publication/kejs-perekr-stka-i-andreya-kokoshki-89619.html",
-    "summary": "17 участников, 1 миллион рублей, 5 дней и один супермаркет — что осталось за кадром шоу «Агентство насилия»",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89619_st.jpg",
-    "chat_id": 458668130,
-    "num": 62,
-    "kind": "photo",
-    "msg_id": 115,
-    "sent_at": "2026-12-18T19:23:26.691416+00:00"
-  },
-  {
-    "id8": "0e254c99",
-    "hash": "0e254c990bbc226d328f11b14b3b894054db70dd74f93b63f578fe678c76b390",
-    "title": "Retroid показала дизайн новой игровой консоли Pocket Flip 3",
-    "link": "https://4pda.to/2026/12/18/464626/retroid_pokazala_dizajn_novoj_igrovoj_konsoli_pocket_flip_3/",
-    "summary": "Компания Retroid готовит к выходу новое поколение портативной игровой консоли — Pocket Flip 3. В преддверии этого события производитель подтвердил скорый выход новинки и опубликовал первое её изображение, [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 63,
-    "kind": "text",
-    "msg_id": 116,
-    "sent_at": "2026-12-18T19:23:27.386008+00:00"
-  },
-  {
     "id8": "05cb1081",
     "hash": "05cb1081d222fc0ae0f20278ac263d49f8a56551c40b16f432637ad2ccbf0b2f",
     "title": "Учёные вырастили клетки человеческого мозга на кремниевых пластинах",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 118,
     "sent_at": "2026-12-19T17:34:24.110547+00:00"
+  },
+  {
+    "id8": "3c269530",
+    "hash": "3c2695300be2adfaaa0e97fb20040ca076e2c0aeadfa58dcbac9b48bdc0c232c",
+    "title": "Колёсный робот-гуманоид ALLEX-02 может двигаться в любом направлении",
+    "link": "https://4pda.to/2026/12/19/464534/kolyosnyj_robot_gumanoid_allex_02_mozhet_dvigatsya_v_lyubom_napravlenii/",
+    "summary": "Южнокорейская компания WIRobotics в преддверии выставки CES 2027 анонсировала нового человекоподобного робота ALLEX-02. Необычным его делают ловкие кисти и четырёхколёсная платформа. Такая конструкция [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 66,
+    "kind": "text",
+    "msg_id": 119,
+    "sent_at": "2026-12-19T20:30:00.611683+00:00"
+  },
+  {
+    "id8": "3b44e88c",
+    "hash": "3b44e88c6c103c12fe029a4b77f2229afacbc34e612f29f210f767a476349ec5",
+    "title": "Умная наклейка с ИИ самостоятельно определяет свежесть продуктов",
+    "link": "https://4pda.to/2026/12/19/464537/umnaya_naklejka_s_ii_samostoyatelno_opredelyaet_svezhest_produktov/",
+    "summary": "Учёные из Университета Сонгюнгван и Калифорнийского технологического института разработали прототип устройства, который определяет качество продуктов при обычном прикосновении. Разработка получила [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 67,
+    "kind": "text",
+    "msg_id": 120,
+    "sent_at": "2026-12-19T20:30:00.999241+00:00"
+  },
+  {
+    "id8": "c46403a9",
+    "hash": "c46403a99eb72cf980168b4d8606ac62088cbb0cec27a3ffe4cfca77ab9874b1",
+    "title": "Голосовой режим ChatGPT научился видеть",
+    "link": "https://4pda.to/2026/12/19/464657/golosovoj_rezhim_chatgpt_nauchilsya_videt/",
+    "summary": "OpenAI выпустила обновление голосового режима ChatGPT на базе модели GPT-Live-1.2. Теперь виртуальный ассистент может одновременно слушать пользователя, отвечать ему и анализировать видео с камеры смартфона [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 68,
+    "kind": "text",
+    "msg_id": 121,
+    "sent_at": "2026-12-19T20:30:01.139101+00:00"
   }
 ]
