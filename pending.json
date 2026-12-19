@@ -1,31 +1,5 @@
 [
   {
-    "id8": "a52284ca",
-    "hash": "a52284ca9b4e85510b5bd5ab090af5ea7cabbf54730317698c3021c957224dbc",
-    "title": "Depot вошло в топ-20 мирового рейтинга Pentawards",
-    "link": "https://www.sostav.ru/publication/depot-voshlo-v-top-20-mirovogo-rejtinga-pentawards-89622.html",
-    "summary": "Агентство заняло 20-е место в общем рейтинге, а два российских вуза вошли в студенческий топ-10 конкурса",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89622_st.jpg",
-    "chat_id": 458668130,
-    "num": 59,
-    "kind": "photo",
-    "msg_id": 112,
-    "sent_at": "2026-12-18T14:57:19.932448+00:00"
-  },
-  {
-    "id8": "d91c7262",
-    "hash": "d91c7262eb3cb05f0a63becef70a525397ce2eec4511706c2ffe907de8be11d9",
-    "title": "Экс-канцлер Германии Герхард Шредер ушел из набсовета «Гиперглобуса»",
-    "link": "https://www.sostav.ru/publication/eks-kantsler-germanii-gerkhard-shreder-pokinet-nabsovet-giperglobusa-89621.html",
-    "summary": "В компании объяснили решение изменением правовых условий в Евросоюзе",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/18/preview/89621_st.jpg",
-    "chat_id": 458668130,
-    "num": 60,
-    "kind": "photo",
-    "msg_id": 113,
-    "sent_at": "2026-12-18T14:57:23.030523+00:00"
-  },
-  {
     "id8": "c353b6be",
     "hash": "c353b6be6c1b746beb2c996d4888cc5bbf4a32b848aa243f3e5696b87a01c641",
     "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 116,
     "sent_at": "2026-12-18T19:23:27.386008+00:00"
+  },
+  {
+    "id8": "05cb1081",
+    "hash": "05cb1081d222fc0ae0f20278ac263d49f8a56551c40b16f432637ad2ccbf0b2f",
+    "title": "Учёные вырастили клетки человеческого мозга на кремниевых пластинах",
+    "link": "https://4pda.to/2026/12/19/464535/uchyonye_vyrastili_kletki_chelovecheskogo_mozga_na_kremnievykh_plastinakh/",
+    "summary": "Китайские учёные выращивают клетки человеческого мозга на кремниевых пластинах, чтобы создать необычную вычислительную систему для искусственного интеллекта. Проектом занимается шанхайская компания Shanghai [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 64,
+    "kind": "text",
+    "msg_id": 117,
+    "sent_at": "2026-12-19T17:34:23.761959+00:00"
+  },
+  {
+    "id8": "bdabd5b5",
+    "hash": "bdabd5b53b704703421f09102ba14eca832fd5f7a3d4bbc1f973aa93101168c0",
+    "title": "Написанное ИИ приложение превращает смартфон в грелку для рук",
+    "link": "https://4pda.to/2026/12/19/464599/napisannoe_ii_prilozhenie_prevraschaet_smartfon_v_grelku_dlya_ruk/",
+    "summary": "Разработчик под ником Toki представил Warmly — необычное приложение, которое превращает iPhone в импровизированную грелку. Оно специально нагружает процессор и графический чип смартфона до пределов, заставляя [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 65,
+    "kind": "text",
+    "msg_id": 118,
+    "sent_at": "2026-12-19T17:34:24.110547+00:00"
   }
 ]
