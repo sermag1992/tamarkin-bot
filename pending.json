@@ -37,5 +37,31 @@
     "kind": "photo",
     "msg_id": 129,
     "sent_at": "2026-12-21T23:18:38.584333+00:00"
+  },
+  {
+    "id8": "4eee5647",
+    "hash": "4eee5647a5198560f4f137b56b42ee76102a8803c28dacfaa341008f913df646",
+    "title": "Гарик Харламов поднялся на восемь позиций в рейтинге доверия к медийным персонам",
+    "link": "https://www.sostav.ru/publication/garik-kharlamov-podnyalsya-na-vosem-pozitsij-v-rejtinge-doveriya-k-medijnym-personam-89686.html",
+    "summary": "Владимир Соловьёв, Андрей Малахов и Павел Воля сохраняют лидирующие позиции",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/22/preview/89686_st.jpg",
+    "chat_id": 458668130,
+    "num": 4,
+    "kind": "photo",
+    "msg_id": 130,
+    "sent_at": "2026-12-22T03:59:36.358047+00:00"
+  },
+  {
+    "id8": "d49e6a20",
+    "hash": "d49e6a20f7876f3d211694e57e2a6a1285f2f246439a6d190e0a33a46f8d9383",
+    "title": "Инсайды #4002: OnePlus 16R, Intel Nova Lake и HMD Solo 2",
+    "link": "https://4pda.to/2026/12/22/464676/insajdy_4002_oneplus_16r_intel_nova_lake_i_hmd_solo_2/",
+    "summary": "В этом выпуске Инсайдов: раскрыты характеристики OnePlus 16R; Intel изменит правила разгона процессоров Nova Lake; HMD выпустит смартфон с дизайном под iPhone Air. Раскрыты характеристики OnePlus 16R Инсайдер [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 5,
+    "kind": "text",
+    "msg_id": 131,
+    "sent_at": "2026-12-22T03:59:38.960641+00:00"
   }
 ]
