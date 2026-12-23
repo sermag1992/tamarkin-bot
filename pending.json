@@ -1,44 +1,5 @@
 [
   {
-    "id8": "28fb1b21",
-    "hash": "28fb1b215f3d5e08f75361cb6d4462e8aaea7c18a0817cc8e00f2ca08d8b5381",
-    "title": "Автор BioShock рассказал о своём участии в ремейке. Он вернулся на полчаса",
-    "link": "https://4pda.to/2026/12/21/464702/avtor_bioshock_rasskazal_o_svoyom_uchastii_v_remejke_on_vernulsya_na_polchasa/",
-    "summary": "На недавней The Game Awards поклонникам BioShock представили сразу две игры по любимой вселенной, однако сам её создатель сейчас занят совсем другим проектом. Как выяснилось из интервью Кена Левина изданию [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 1,
-    "kind": "text",
-    "msg_id": 127,
-    "sent_at": "2026-12-21T23:18:34.329030+00:00"
-  },
-  {
-    "id8": "96931249",
-    "hash": "96931249891fbd0c6edc3e6793b36800088a9f73b6abca9357fc23f49a1e8f14",
-    "title": "«Итоги года 2026»: лучшие диджитал-проекты",
-    "link": "https://www.sostav.ru/publication/itogi-goda-2026-luchshie-didzhital-proekty-89649.html",
-    "summary": "Читатели Sostav и эксперты индустрии выбрали самые яркие онлайн-кейсы года",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/21/preview/89649_st.jpg",
-    "chat_id": 458668130,
-    "num": 2,
-    "kind": "photo",
-    "msg_id": 128,
-    "sent_at": "2026-12-21T23:18:34.847184+00:00"
-  },
-  {
-    "id8": "dfc37b80",
-    "hash": "dfc37b8077b091cb35f7b15b1387d733d75b764237873e91295d0246dfe800f7",
-    "title": "«Яндекс Недвижимость» запустила MCP-сервер для работы с данными партнерского кабинета",
-    "link": "https://www.sostav.ru/publication/yandeks-nedvizhimost-zapustila-mcp-server-dlya-raboty-s-dannymi-partn-rskogo-kabineta-89650.html",
-    "summary": "Застройщики могут получать и анализировать сводки по данным своего кабинета в диалоге с ИИ-ассистентом",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/21/preview/89650_st.jpg",
-    "chat_id": 458668130,
-    "num": 3,
-    "kind": "photo",
-    "msg_id": 129,
-    "sent_at": "2026-12-21T23:18:38.584333+00:00"
-  },
-  {
     "id8": "4eee5647",
     "hash": "4eee5647a5198560f4f137b56b42ee76102a8803c28dacfaa341008f913df646",
     "title": "Гарик Харламов поднялся на восемь позиций в рейтинге доверия к медийным персонам",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 131,
     "sent_at": "2026-12-22T03:59:38.960641+00:00"
+  },
+  {
+    "id8": "8ff960df",
+    "hash": "8ff960dfe6edc6583cae5ff744054aa3cf03aba53fcbb90e58845cca7095747c",
+    "title": "Число производителей готовой еды в России выросло на 6,3%",
+    "link": "https://www.sostav.ru/publication/chislo-proizvoditelej-gotovoj-edy-v-rossii-vyroslo-na-6-3-89730.html",
+    "summary": "Рынок расширяется за счет увеличения спроса на порционные блюда",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89730_st.jpg",
+    "chat_id": 458668130,
+    "num": 6,
+    "kind": "photo",
+    "msg_id": 132,
+    "sent_at": "2026-12-23T03:17:14.375419+00:00"
+  },
+  {
+    "id8": "ff2ebcc2",
+    "hash": "ff2ebcc21fb5ca4780dfa6cfb5a7c231bfe59b39ed480beaeef3ca8b2adebc35",
+    "title": "Суточная аудитория Telegram в России сократилась в два раза за год",
+    "link": "https://www.sostav.ru/publication/sutochnaya-auditoriya-telegram-v-rossii-za-god-sokratilas-bolee-chem-vdvoe-89729.html",
+    "summary": "Мессенджер при этом сохраняет наиболее вовлеченную и платежеспособную аудиторию",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89729_st.jpg",
+    "chat_id": 458668130,
+    "num": 7,
+    "kind": "photo",
+    "msg_id": 133,
+    "sent_at": "2026-12-23T03:17:16.601494+00:00"
+  },
+  {
+    "id8": "7ab95cc6",
+    "hash": "7ab95cc65067185c2924092ce339d629d1317e30ba5d7e4bc21fef66b295bf52",
+    "title": "Microsoft перевыпустила легендарные обои «Безмятежность» из Windows XP",
+    "link": "https://4pda.to/2026/12/22/464768/microsoft_perevypustila_legendarnye_oboi_bezmyatezhnost_iz_windows_xp/",
+    "summary": "Microsoft выпустила новую версию знаменитых обоев «Безмятежность» (Bliss), которые стали одним из символов Windows XP. Обновлённый вариант сочетает знакомый пейзаж в минималистичном исполнении с элементами [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 8,
+    "kind": "text",
+    "msg_id": 134,
+    "sent_at": "2026-12-23T03:17:19.985017+00:00"
   }
 ]
