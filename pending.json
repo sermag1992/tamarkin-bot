@@ -1,31 +1,5 @@
 [
   {
-    "id8": "4eee5647",
-    "hash": "4eee5647a5198560f4f137b56b42ee76102a8803c28dacfaa341008f913df646",
-    "title": "Гарик Харламов поднялся на восемь позиций в рейтинге доверия к медийным персонам",
-    "link": "https://www.sostav.ru/publication/garik-kharlamov-podnyalsya-na-vosem-pozitsij-v-rejtinge-doveriya-k-medijnym-personam-89686.html",
-    "summary": "Владимир Соловьёв, Андрей Малахов и Павел Воля сохраняют лидирующие позиции",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/22/preview/89686_st.jpg",
-    "chat_id": 458668130,
-    "num": 4,
-    "kind": "photo",
-    "msg_id": 130,
-    "sent_at": "2026-12-22T03:59:36.358047+00:00"
-  },
-  {
-    "id8": "d49e6a20",
-    "hash": "d49e6a20f7876f3d211694e57e2a6a1285f2f246439a6d190e0a33a46f8d9383",
-    "title": "Инсайды #4002: OnePlus 16R, Intel Nova Lake и HMD Solo 2",
-    "link": "https://4pda.to/2026/12/22/464676/insajdy_4002_oneplus_16r_intel_nova_lake_i_hmd_solo_2/",
-    "summary": "В этом выпуске Инсайдов: раскрыты характеристики OnePlus 16R; Intel изменит правила разгона процессоров Nova Lake; HMD выпустит смартфон с дизайном под iPhone Air. Раскрыты характеристики OnePlus 16R Инсайдер [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 5,
-    "kind": "text",
-    "msg_id": 131,
-    "sent_at": "2026-12-22T03:59:38.960641+00:00"
-  },
-  {
     "id8": "8ff960df",
     "hash": "8ff960dfe6edc6583cae5ff744054aa3cf03aba53fcbb90e58845cca7095747c",
     "title": "Число производителей готовой еды в России выросло на 6,3%",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 134,
     "sent_at": "2026-12-23T03:17:19.985017+00:00"
+  },
+  {
+    "id8": "7fa7dd53",
+    "hash": "7fa7dd53424db442731e818ea5faa9632f8f383f12f2baab907d879d0b27f295",
+    "title": "80% PR-специалистов используют генеративный ИИ в повседневной работе",
+    "link": "https://www.sostav.ru/publication/80-pr-spetsialistov-ispolzuyut-generativnyj-ii-v-povsednevnoj-rabote-89744.html",
+    "summary": "Только 12% потребителей комфортно воспринимают новости, созданные исключительно ИИ",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89744_st.jpg",
+    "chat_id": 458668130,
+    "num": 9,
+    "kind": "photo",
+    "msg_id": 135,
+    "sent_at": "2026-12-23T10:28:16.833413+00:00"
+  },
+  {
+    "id8": "9950b58a",
+    "hash": "9950b58ab0b4b92a8e8b8b6494f7a2f1b7fe428468871349a7e898db09a7d256",
+    "title": "70% директоров по маркетингу не получили ожидаемой отдачи от ИИ",
+    "link": "https://www.sostav.ru/publication/70-direktorov-po-marketingu-poka-ne-poluchili-ozhidaemoj-otdachi-ot-ii-89742.html",
+    "summary": "Большинство компаний пока не смогли превратить эксперименты с искусственным интеллектом в заметный бизнес-результат.",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89742_st.jpg",
+    "chat_id": 458668130,
+    "num": 10,
+    "kind": "photo",
+    "msg_id": 136,
+    "sent_at": "2026-12-23T10:28:20.998094+00:00"
   }
 ]
