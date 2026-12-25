@@ -1,31 +1,5 @@
 [
   {
-    "id8": "012aa414",
-    "hash": "012aa4145fd1fea94d479102e49ae043c012a1f4e2ed664fa9afafedecf03b32",
-    "title": "Бытовая техника — небытовые амбиции: как российский Hiberg переосмыслил свой бренд",
-    "link": "https://www.sostav.ru/publication/bytovaya-tekhnika-nebytovye-ambitsii-kak-rossijskij-hiberg-pereosmyslil-svoj-brend-89728.html",
-    "summary": "Как выстроить позиционирование и визуальную идентичность российского бренда с амбициями в премиальном сегменте",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/22/preview/89728_st.jpg",
-    "chat_id": 458668130,
-    "num": 14,
-    "kind": "photo",
-    "msg_id": 140,
-    "sent_at": "2026-12-24T16:39:19.554030+00:00"
-  },
-  {
-    "id8": "5fc2d770",
-    "hash": "5fc2d770394f6658a527b9c56822e0fc934a283e50a245e5f6d6cf509d008391",
-    "title": "Нейромемы и контекстные киноинтеграции",
-    "link": "https://www.sostav.ru/publication/nejromemy-i-kontekstnye-kinointegratsii-89798.html",
-    "summary": "Как «Биг Ланч» зaпуcтил кaмпaнию Сhеf’s Ѕресіаl нa CТC",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/24/preview/89798_st.jpg",
-    "chat_id": 458668130,
-    "num": 15,
-    "kind": "photo",
-    "msg_id": 141,
-    "sent_at": "2026-12-24T16:39:22.048153+00:00"
-  },
-  {
     "id8": "d01e2284",
     "hash": "d01e2284704edfef34106cd73409352bbbf2a80b599894389385cf8b7567b34f",
     "title": "Сооснователя «Кухни на районе» Антона Лозина приговорили к 5,5 годам тюрьмы",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 144,
     "sent_at": "2026-12-25T15:51:07.182689+00:00"
+  },
+  {
+    "id8": "ce37834c",
+    "hash": "ce37834c9f73a5d84fcea68c0ee0f8bf11b659913bd3152d8dff066ba9aa2ca4",
+    "title": "Каршеринг BelkaCar может прибегнуть к механизму добанкротной санации",
+    "link": "https://www.sostav.ru/publication/karshering-belkacar-khochet-pribegnut-k-mekhanizmu-dobankrotnoj-sanatsii-89846.html",
+    "summary": "Против компании хотят подать иск о банкротстве",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89846_st.jpg",
+    "chat_id": 458668130,
+    "num": 19,
+    "kind": "photo",
+    "msg_id": 145,
+    "sent_at": "2026-12-25T20:57:18.992098+00:00"
+  },
+  {
+    "id8": "ad7f4ab1",
+    "hash": "ad7f4ab18d98430c2f030ed790d2738bb734e2aa15cafa849ab07a2ca3d28039",
+    "title": "Roborock F25 Ultra Steam Gen 2 с паровой уборкой появился в России",
+    "link": "https://4pda.to/2026/12/25/464659/roborock_f25_ultra_steam_gen_2_s_parovoj_uborkoj_poyavilsya_v_rossii/",
+    "summary": "Roborock представила на российском рынке вертикальный моющий пылесос F25 Ultra Steam Gen 2. Он рассчитан на сухую и влажную уборку, а для борьбы со стойкими загрязнениями предусмотрены пар и нагрев воды, [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 20,
+    "kind": "text",
+    "msg_id": 146,
+    "sent_at": "2026-12-25T20:57:22.650590+00:00"
   }
 ]
