@@ -1,44 +1,5 @@
 [
   {
-    "id8": "6991abdb",
-    "hash": "6991abdb8614636f89eca8da13df1ae29b57a4cfea370bc3a6605b37530d4020",
-    "title": "«М.Видео» запустила доставку заказов в отделения «Почты России»",
-    "link": "https://www.sostav.ru/publication/m-video-zapustila-dostavku-zakazov-v-otdeleniya-pochty-rossii-89787.html",
-    "summary": "Пилот охватывает 28 отделений в Москве, позднее его планируют расширить на другие регионы",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/24/preview/89787_st.jpg",
-    "chat_id": 458668130,
-    "num": 11,
-    "kind": "photo",
-    "msg_id": 137,
-    "sent_at": "2026-12-24T09:16:35.760044+00:00"
-  },
-  {
-    "id8": "fe587ca2",
-    "hash": "fe587ca27801c43de50b8de177cfb7bfdb8a7833a1afcdd93d08db76dea25532",
-    "title": "Тренды медиабизнеса 2026: ограничения, алгоритмы и передел рекламного рынка",
-    "link": "https://www.sostav.ru/publication/trendy-mediabiznesa-2026-ogranicheniya-algoritmy-i-peredel-reklamnogo-rynka-89750.html",
-    "summary": "Как меняются отношения между медиакомпаниями, рекламодателями и аудиторией",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89750_st.jpg",
-    "chat_id": 458668130,
-    "num": 12,
-    "kind": "photo",
-    "msg_id": 138,
-    "sent_at": "2026-12-24T09:16:37.967519+00:00"
-  },
-  {
-    "id8": "276affa7",
-    "hash": "276affa7220093c399129977178d6d20cf888c43167e63a330b65bddb9eb22ca",
-    "title": "+70% открытых счетов за те же деньги: как «Точка Банк» прокачал «ПромоСтраницы»",
-    "link": "https://www.sostav.ru/publication/kak-tochka-bank-prokachal-promostranitsy-89760.html",
-    "summary": "Кaк пoдpужить пepфopманс и контент-маркетинг в нише c долгим циклом выбора",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89760_st.jpg",
-    "chat_id": 458668130,
-    "num": 13,
-    "kind": "photo",
-    "msg_id": 139,
-    "sent_at": "2026-12-24T09:16:39.120804+00:00"
-  },
-  {
     "id8": "012aa414",
     "hash": "012aa4145fd1fea94d479102e49ae043c012a1f4e2ed664fa9afafedecf03b32",
     "title": "Бытовая техника — небытовые амбиции: как российский Hiberg переосмыслил свой бренд",
@@ -63,5 +24,44 @@
     "kind": "photo",
     "msg_id": 141,
     "sent_at": "2026-12-24T16:39:22.048153+00:00"
+  },
+  {
+    "id8": "d01e2284",
+    "hash": "d01e2284704edfef34106cd73409352bbbf2a80b599894389385cf8b7567b34f",
+    "title": "Сооснователя «Кухни на районе» Антона Лозина приговорили к 5,5 годам тюрьмы",
+    "link": "https://www.sostav.ru/publication/soosnovatelya-kukhni-na-rajone-antona-lozina-prigovorili-k-5-5-godam-tyurmy-89845.html",
+    "summary": "Поставщику фасоли для «Кухни на районе» дали семь лет колонии",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89845_st.jpg",
+    "chat_id": 458668130,
+    "num": 16,
+    "kind": "photo",
+    "msg_id": 142,
+    "sent_at": "2026-12-25T15:51:03.423360+00:00"
+  },
+  {
+    "id8": "675fcfb7",
+    "hash": "675fcfb7fbb4361711719d9549e9bf5f4e3e4d3bcb36cf0dfc19521e01b2d5df",
+    "title": "«Итоги года 2026»: лучшие проекты в брендинге",
+    "link": "https://www.sostav.ru/publication/itogi-goda-2026-luchshie-proekty-v-brendinge-89765.html",
+    "summary": "Читатели Sostav и эксперты индустрии выбрали самые заметные решения в области фирменного стиля и дизайна упаковки",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89765_st.jpg",
+    "chat_id": 458668130,
+    "num": 17,
+    "kind": "photo",
+    "msg_id": 143,
+    "sent_at": "2026-12-25T15:51:05.959932+00:00"
+  },
+  {
+    "id8": "91aecfee",
+    "hash": "91aecfeeea48026dae0a45f72f15db5cdb930564c81f8767e1fe76b1e03b365b",
+    "title": "Минцифры предложило снизить ставку НДС на услуги беспилотного такси",
+    "link": "https://www.sostav.ru/publication/mintsifry-predlozhilo-snizit-stavku-nds-na-uslugi-bespilotnogo-taksi-do-10-89843.html",
+    "summary": "Меру рассматривают в рамках национального плана внедрения ИИ",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89843_st.jpg",
+    "chat_id": 458668130,
+    "num": 18,
+    "kind": "photo",
+    "msg_id": 144,
+    "sent_at": "2026-12-25T15:51:07.182689+00:00"
   }
 ]
