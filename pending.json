@@ -1,44 +1,5 @@
 [
   {
-    "id8": "d01e2284",
-    "hash": "d01e2284704edfef34106cd73409352bbbf2a80b599894389385cf8b7567b34f",
-    "title": "Сооснователя «Кухни на районе» Антона Лозина приговорили к 5,5 годам тюрьмы",
-    "link": "https://www.sostav.ru/publication/soosnovatelya-kukhni-na-rajone-antona-lozina-prigovorili-k-5-5-godam-tyurmy-89845.html",
-    "summary": "Поставщику фасоли для «Кухни на районе» дали семь лет колонии",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89845_st.jpg",
-    "chat_id": 458668130,
-    "num": 16,
-    "kind": "photo",
-    "msg_id": 142,
-    "sent_at": "2026-12-25T15:51:03.423360+00:00"
-  },
-  {
-    "id8": "675fcfb7",
-    "hash": "675fcfb7fbb4361711719d9549e9bf5f4e3e4d3bcb36cf0dfc19521e01b2d5df",
-    "title": "«Итоги года 2026»: лучшие проекты в брендинге",
-    "link": "https://www.sostav.ru/publication/itogi-goda-2026-luchshie-proekty-v-brendinge-89765.html",
-    "summary": "Читатели Sostav и эксперты индустрии выбрали самые заметные решения в области фирменного стиля и дизайна упаковки",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/23/preview/89765_st.jpg",
-    "chat_id": 458668130,
-    "num": 17,
-    "kind": "photo",
-    "msg_id": 143,
-    "sent_at": "2026-12-25T15:51:05.959932+00:00"
-  },
-  {
-    "id8": "91aecfee",
-    "hash": "91aecfeeea48026dae0a45f72f15db5cdb930564c81f8767e1fe76b1e03b365b",
-    "title": "Минцифры предложило снизить ставку НДС на услуги беспилотного такси",
-    "link": "https://www.sostav.ru/publication/mintsifry-predlozhilo-snizit-stavku-nds-na-uslugi-bespilotnogo-taksi-do-10-89843.html",
-    "summary": "Меру рассматривают в рамках национального плана внедрения ИИ",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89843_st.jpg",
-    "chat_id": 458668130,
-    "num": 18,
-    "kind": "photo",
-    "msg_id": 144,
-    "sent_at": "2026-12-25T15:51:07.182689+00:00"
-  },
-  {
     "id8": "ce37834c",
     "hash": "ce37834c9f73a5d84fcea68c0ee0f8bf11b659913bd3152d8dff066ba9aa2ca4",
     "title": "Каршеринг BelkaCar может прибегнуть к механизму добанкротной санации",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 146,
     "sent_at": "2026-12-25T20:57:22.650590+00:00"
+  },
+  {
+    "id8": "13d214df",
+    "hash": "13d214dfd15a452126da0c4508300b5e0966825cfee1168f5555b374c0c23b28",
+    "title": "Обзор Сбер 8000: картинка, звук и немного магии",
+    "link": "https://4pda.to/2026/12/26/464947/obzor_sber_8000_kartinka_zvuk_i_nemnogo_magii/",
+    "summary": "MiniLED-подсветка, встроенная акустика с сабвуфером и отечественная программная платформа. Разбираемся, что умеет 55-дюймовый телевизор Сбер и насколько хорош он в повседневных сценариях. Знакомимся с [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 21,
+    "kind": "text",
+    "msg_id": 147,
+    "sent_at": "2026-12-26T18:29:41.091662+00:00"
+  },
+  {
+    "id8": "ee99974d",
+    "hash": "ee99974d830b2daca45b7c2ac4386d858292698d591f839c9398b32214c5dac1",
+    "title": "ASUS выпустила 40-килограммовый игровой ПК с голографическими вентиляторами",
+    "link": "https://4pda.to/2026/12/26/464949/asus_vypustila_40_kilogrammovyj_igrovoj_pk_s_golograficheskimi_ventilyatorami/",
+    "summary": "ASUS объявила цену специальной версии игрового компьютера ROG G1000, приуроченной к 20-летию бренда Republic of Gamers. Одной из особенностей модели, помимо флагманской начинки, стала система AniMe [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 22,
+    "kind": "text",
+    "msg_id": 148,
+    "sent_at": "2026-12-26T18:29:41.497220+00:00"
+  },
+  {
+    "id8": "56bcb828",
+    "hash": "56bcb82859d3a91f7f8d0c9c296a2140a3ffedc421a4da7b04a1f00c05fdabce",
+    "title": "Строительные блоки из пластика в 5 раз прочнее бетона при растяжении",
+    "link": "https://4pda.to/2026/12/26/464891/stroitelnye_bloki_iz_plastika_v_5_raz_prochnee_betona_pri_rastyazhenii/",
+    "summary": "Учёные из Сеульского национального университета вместе с компанией Korea Science начали массово производить строительные блоки из пластиковых отходов. Материал может найти применение в строительстве и [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 23,
+    "kind": "text",
+    "msg_id": 149,
+    "sent_at": "2026-12-26T18:29:41.720393+00:00"
   }
 ]
