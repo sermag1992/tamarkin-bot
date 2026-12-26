@@ -1,31 +1,5 @@
 [
   {
-    "id8": "ce37834c",
-    "hash": "ce37834c9f73a5d84fcea68c0ee0f8bf11b659913bd3152d8dff066ba9aa2ca4",
-    "title": "Каршеринг BelkaCar может прибегнуть к механизму добанкротной санации",
-    "link": "https://www.sostav.ru/publication/karshering-belkacar-khochet-pribegnut-k-mekhanizmu-dobankrotnoj-sanatsii-89846.html",
-    "summary": "Против компании хотят подать иск о банкротстве",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/25/preview/89846_st.jpg",
-    "chat_id": 458668130,
-    "num": 19,
-    "kind": "photo",
-    "msg_id": 145,
-    "sent_at": "2026-12-25T20:57:18.992098+00:00"
-  },
-  {
-    "id8": "ad7f4ab1",
-    "hash": "ad7f4ab18d98430c2f030ed790d2738bb734e2aa15cafa849ab07a2ca3d28039",
-    "title": "Roborock F25 Ultra Steam Gen 2 с паровой уборкой появился в России",
-    "link": "https://4pda.to/2026/12/25/464659/roborock_f25_ultra_steam_gen_2_s_parovoj_uborkoj_poyavilsya_v_rossii/",
-    "summary": "Roborock представила на российском рынке вертикальный моющий пылесос F25 Ultra Steam Gen 2. Он рассчитан на сухую и влажную уборку, а для борьбы со стойкими загрязнениями предусмотрены пар и нагрев воды, [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 20,
-    "kind": "text",
-    "msg_id": 146,
-    "sent_at": "2026-12-25T20:57:22.650590+00:00"
-  },
-  {
     "id8": "13d214df",
     "hash": "13d214dfd15a452126da0c4508300b5e0966825cfee1168f5555b374c0c23b28",
     "title": "Обзор Сбер 8000: картинка, звук и немного магии",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 149,
     "sent_at": "2026-12-26T18:29:41.720393+00:00"
+  },
+  {
+    "id8": "5f2cc7d4",
+    "hash": "5f2cc7d4c4746864b3a3d346dcda505935f4bfcc3723a6fdb1edbf4f75731329",
+    "title": "Бренды меняют подход к рассылкам бесплатной продукции блогерам",
+    "link": "https://www.sostav.ru/publication/brendy-menyayut-podkhod-k-rassylkam-besplatnoj-produktsii-blogeram-89847.html",
+    "summary": "Больше половины бесплатных образцов не становятся поводом для публикаций",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/26/preview/89847_st.jpg",
+    "chat_id": 458668130,
+    "num": 24,
+    "kind": "photo",
+    "msg_id": 150,
+    "sent_at": "2026-12-26T22:22:08.928934+00:00"
+  },
+  {
+    "id8": "e56748cf",
+    "hash": "e56748cf94410f4172f81cb9e3683ab9facdcea2e373eb40724f096a51b0e665",
+    "title": "Экран тоньше человеческого волоса можно носить прямо на коже",
+    "link": "https://4pda.to/2026/12/26/464896/ekran_tonshe_chelovecheskogo_volosa_mozhno_nosit_pryamo_na_kozhe/",
+    "summary": "Исследователи Токийского университета разработали ультратонкий экран, который можно носить прямо на коже. Плёнка повторяет её складки и растягивается при движении. В будущем она сможет показывать пульс [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 25,
+    "kind": "text",
+    "msg_id": 151,
+    "sent_at": "2026-12-26T22:22:11.199598+00:00"
   }
 ]
