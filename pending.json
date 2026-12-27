@@ -1,31 +1,5 @@
 [
   {
-    "id8": "5f2cc7d4",
-    "hash": "5f2cc7d4c4746864b3a3d346dcda505935f4bfcc3723a6fdb1edbf4f75731329",
-    "title": "Бренды меняют подход к рассылкам бесплатной продукции блогерам",
-    "link": "https://www.sostav.ru/publication/brendy-menyayut-podkhod-k-rassylkam-besplatnoj-produktsii-blogeram-89847.html",
-    "summary": "Больше половины бесплатных образцов не становятся поводом для публикаций",
-    "image_url": "https://www.sostav.ru/images/news/2026/12/26/preview/89847_st.jpg",
-    "chat_id": 458668130,
-    "num": 24,
-    "kind": "photo",
-    "msg_id": 150,
-    "sent_at": "2026-12-26T22:22:08.928934+00:00"
-  },
-  {
-    "id8": "e56748cf",
-    "hash": "e56748cf94410f4172f81cb9e3683ab9facdcea2e373eb40724f096a51b0e665",
-    "title": "Экран тоньше человеческого волоса можно носить прямо на коже",
-    "link": "https://4pda.to/2026/12/26/464896/ekran_tonshe_chelovecheskogo_volosa_mozhno_nosit_pryamo_na_kozhe/",
-    "summary": "Исследователи Токийского университета разработали ультратонкий экран, который можно носить прямо на коже. Плёнка повторяет её складки и растягивается при движении. В будущем она сможет показывать пульс [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 25,
-    "kind": "text",
-    "msg_id": 151,
-    "sent_at": "2026-12-26T22:22:11.199598+00:00"
-  },
-  {
     "id8": "576d9ef1",
     "hash": "576d9ef12c3c5c8993cfd504a4a482c57f983f43e575aed623c342b071662479",
     "title": "Seiko выпустила прикроватные часы с радио и ручной подзарядкой",
@@ -63,5 +37,31 @@
     "kind": "text",
     "msg_id": 154,
     "sent_at": "2026-12-27T19:13:40.386113+00:00"
+  },
+  {
+    "id8": "bf39f7fb",
+    "hash": "bf39f7fb854660fc1684a27fd35e4421412de0ba436e8983cb705f364de5a8cb",
+    "title": "ИИ для синтеза речи поместился в QR-код",
+    "link": "https://4pda.to/2026/12/27/464723/ii_dlya_sinteza_rechi_pomestilsya_v_qr_kod/",
+    "summary": "Разработчик из Ampixa Labs создал одну из самых компактных нейросетей для озвучки текста. Её уменьшенную версию удалось уместить в обычный QR-код размером всего 2,8 КБ. Более крупный вариант работает без [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 29,
+    "kind": "text",
+    "msg_id": 155,
+    "sent_at": "2026-12-27T22:58:13.391887+00:00"
+  },
+  {
+    "id8": "94d2d41b",
+    "hash": "94d2d41bacc3b4e7711c158ebcbc6c6343210d799c933ea475ab68827e8b0293",
+    "title": "400 роботов Figure с «общим сознанием» учатся выполнять бытовые задачи [ВИДЕО]",
+    "link": "https://4pda.to/2026/12/27/464823/400_robotov_figure_s_obschim_soznaniem_uchatsya_vypolnyat_bytovye_zadachi_video/",
+    "summary": "Компания Figure AI открыла тренировочный центр The Loop, где 400 гуманоидных роботов Figure 03 одновременно учатся выполнять задачи. Пока их главная работа — загружать посуду в посудомоечные машины. Справляются [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 30,
+    "kind": "text",
+    "msg_id": 156,
+    "sent_at": "2026-12-27T22:58:13.570133+00:00"
   }
 ]
