@@ -1,44 +1,5 @@
 [
   {
-    "id8": "576d9ef1",
-    "hash": "576d9ef12c3c5c8993cfd504a4a482c57f983f43e575aed623c342b071662479",
-    "title": "Seiko выпустила прикроватные часы с радио и ручной подзарядкой",
-    "link": "https://4pda.to/2026/12/27/464718/seiko_vypustila_prikrovatnye_chasy_s_radio_i_ruchnoj_podzaryadkoj/",
-    "summary": "Японская компания Seiko представила новые многофункциональные прикроватные часы KR526W. Аксессуар показывает время, работает как будильник и радиоприёмник, а при отключении электричества может помочь [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 26,
-    "kind": "text",
-    "msg_id": 152,
-    "sent_at": "2026-12-27T19:13:39.941567+00:00"
-  },
-  {
-    "id8": "5a735e70",
-    "hash": "5a735e707d0c2d5cc174c5718fd7ee8b763411fc218cdc448337392c5ea1cbff",
-    "title": "ИИ научился оценивать риск смерти человека по одной фотографии лица",
-    "link": "https://4pda.to/2026/12/27/464725/ii_nauchilsya_otsenivat_risk_smerti_cheloveka_po_odnoj_fotografii_litsa/",
-    "summary": "Учёные из Копенгагенского университета разработали нейросеть, способную оценивать риск смерти пациента по одной фотографии лица. Модель анализирует снимок, сделанный при поступлении в больницу, и помогает [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 27,
-    "kind": "text",
-    "msg_id": 153,
-    "sent_at": "2026-12-27T19:13:40.155860+00:00"
-  },
-  {
-    "id8": "3a4ebb25",
-    "hash": "3a4ebb25a4c9a502f6e0ff4869215e51ea9c2f2601c945f84ca541228fd1afde",
-    "title": "Камера Await автоматически заказывает печать сделанных фото",
-    "link": "https://4pda.to/2026/12/27/464719/kamera_await_avtomaticheski_zakazyvaet_pechat_sdelannykh_foto/",
-    "summary": "Швейцарская компания Rolling Square выпустила необычную цифровую камеру Await. У неё нет привычного экрана для просмотра кадров. Вместо этого камера отправляет снимки в приложение, а затем может автоматически [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 28,
-    "kind": "text",
-    "msg_id": 154,
-    "sent_at": "2026-12-27T19:13:40.386113+00:00"
-  },
-  {
     "id8": "bf39f7fb",
     "hash": "bf39f7fb854660fc1684a27fd35e4421412de0ba436e8983cb705f364de5a8cb",
     "title": "ИИ для синтеза речи поместился в QR-код",
@@ -63,5 +24,44 @@
     "kind": "text",
     "msg_id": 156,
     "sent_at": "2026-12-27T22:58:13.570133+00:00"
+  },
+  {
+    "id8": "f2a1acd8",
+    "hash": "f2a1acd8deb8614e9200cf063a785b80743791b14ba18b72b8cf87208b009f97",
+    "title": "Star Wars: Knights of the Old Republic получила русский дубляж",
+    "link": "https://4pda.to/2026/12/28/464989/star_wars_knights_of_the_old_republic_poluchila_russkij_dublyazh/",
+    "summary": "Поклонники «Звёздных войн» ждут ремейк Star Wars: Knights of the Old Republic, чтобы вновь отправиться в далёкую-далёкую галактику. Ещё один повод подкинули студии неофициального дубляжа: теперь у [...]",
+    "image_url": null,
+    "chat_id": 458668130,
+    "num": 31,
+    "kind": "text",
+    "msg_id": 157,
+    "sent_at": "2026-12-28T21:06:21.386257+00:00"
+  },
+  {
+    "id8": "4e7ff886",
+    "hash": "4e7ff8867eb18fbb6b867864de9be8ef22846503ddf5884339b4aa5ee7accbc5",
+    "title": "Рост российского ИТ-рынка замедлился",
+    "link": "https://www.sostav.ru/publication/rost-rossijskogo-it-rynka-zamedlilsya-89900.html",
+    "summary": "К концу 2026 года рынок в России увеличился на 11%, до 3,49 трлн рублей",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/28/preview/89900_st.jpg",
+    "chat_id": 458668130,
+    "num": 32,
+    "kind": "photo",
+    "msg_id": 158,
+    "sent_at": "2026-12-28T21:06:21.831262+00:00"
+  },
+  {
+    "id8": "798b9f19",
+    "hash": "798b9f1954f3e76cdf153fbe1d5f771c9a1ee952c30a6dfb94b3cac225a77ee4",
+    "title": "Число заявок на регистрацию товарных знаков выросло в России на 5%",
+    "link": "https://www.sostav.ru/publication/chislo-zayavok-na-registratsiyu-tovarnykh-znakov-vyroslo-na-5-89899.html",
+    "summary": "За 11 месяцев 2026 года было подано более 146 тысяч заявок",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/28/preview/89899_st.jpg",
+    "chat_id": 458668130,
+    "num": 33,
+    "kind": "photo",
+    "msg_id": 159,
+    "sent_at": "2026-12-28T21:06:24.443651+00:00"
   }
 ]
