@@ -1,6 +1,7 @@
 """Личное одобрение новостей: кандидаты приходят владельцу в Telegram,
 публикация в канал — по кнопке или команде «публикуй»."""
 import html
+import io
 import json
 import logging
 import os
@@ -21,6 +22,8 @@ from image_generator import ImageGenerator
 from news_parser import NewsItem, PostedStore
 from telegram_poster import TelegramPoster
 from text_hook import HookWriter
+from editorial import History, similar
+from PIL import Image, ImageDraw
 
 logger = logging.getLogger(__name__)
 
@@ -112,7 +115,7 @@ def candidate_caption(title: str, summary: str, link: str, num: int, suffix: str
         f"<b>Новость №{num}</b>\n\n"
         f"<b>{html.escape(title)}</b>\n\n"
         f"{html.escape(summary)}\n\n"
-        f"{link}"
+        f"{html.escape(link)}"
         f"{suffix}"
     )
 
@@ -156,37 +159,45 @@ async def _edit_card(
         logger.warning("Не удалось обновить карточку кандидата: %s", exc)
 
 
-async def publish_pending_item(
-    session: aiohttp.ClientSession,
-    config: Config,
-    item: dict,
-    generator: ImageGenerator,
-    poster: TelegramPoster,
-) -> bool:
-    """Публикация одобренной новости в канал: хук + картинка + пост."""
-    hook = ""
-    body = item.get("summary") or item["title"]
-    try:
-        hw = await HookWriter().write(session, item["title"], body)
-        hook, body = hw["hook"], hw["body"]
-        logger.info("Хук сгенерирован: %s", hook)
-    except Exception as exc:
-        logger.warning("Хук не сгенерирован (%s), публикую исходный текст.", exc)
+def brand_background() -> bytes:
+    """Original, reusable graphic. The approved watermark is applied by TelegramPoster."""
+    im=Image.new("RGB",(1200,675),(24,34,40))
+    draw=ImageDraw.Draw(im)
+    for x in range(1200):
+        k=x/1199
+        draw.line((x,0,x,675),fill=(int(28-10*k),int(40+18*k),int(48+1*k)))
+    for n in range(6):
+        draw.rounded_rectangle((62+n*32,60+n*25,790+n*32,430+n*25),radius=45,outline=(45+n*7,82+n*8,72+n*5),width=2)
+    draw.ellipse((935,75,1085,225),outline=(72,187,120),width=5)
+    draw.line((1065,205,1140,280),fill=(72,187,120),width=8)
+    out=io.BytesIO()
+    im.save(out,format="JPEG",quality=92)
+    return out.getvalue()
 
-    image_bytes = None
-    if item.get("image_url"):
-        image_bytes = await ImageGenerator.download_image(session, item["image_url"])
-    if image_bytes is None:
+
+async def publish_pending_item(session, config, item, generator, poster, history):
+    """Публикация одобренной новости; лимиты в часовом поясе Новосибирска."""
+    entry={"title":item.get("original_title",item["title"]),"link":item["link"],"source":item.get("source")}
+    if not history.allowed(item,config.MAX_POSTS_PER_DAY,config.MAX_POSTS_PER_SOURCE):
+        logger.info("Дневной лимит: %s",item["title"]); return False
+    if any(r["status"]=="published" and similar(r,entry) for r in history.records):
+        logger.warning("Повторная публикация отклонена: %s",item["title"]); return False
+    # Newly selected cards have editor text already generated in the same LLM batch.
+    body=item.get("editorial_body") or "Подробнее — по ссылке на материал."
+    title=item.get("editorial_title") or item["title"]
+    if not re.search(r"[А-Яа-яЁё]",title):
+        logger.warning("Нет русского заголовка; публикация отменена"); return False
+    image_bytes=brand_background()
+    # Publisher images require an explicit permitted mode AND source permission.
+    if config.IMAGE_MODE=="rss" and item.get("image_allowed") and item.get("image_url"):
         try:
-            image_bytes = await generator.generate_pollinations(
-                session, generator.build_prompt(item["title"], body)
-            )
-        except Exception as exc:
-            logger.warning("Картинка не получена: %s", exc)
-
-    if image_bytes:
-        return await poster.post(item["title"], body, item["link"], image_bytes, hook=hook)
-    return await poster.post_text(item["title"], body, item["link"], hook=hook)
+            image_bytes=await ImageGenerator.download_image(session,item["image_url"]) or image_bytes
+            with Image.open(io.BytesIO(image_bytes)) as im: im.verify()
+        except Exception:
+            image_bytes=brand_background()
+    ok=await poster.post(title,body,item["link"],image_bytes)
+    if ok: history.remember(entry,"published")
+    return ok
 
 
 async def _handle_callback(
@@ -199,6 +210,7 @@ async def _handle_callback(
     generator: ImageGenerator,
     poster: TelegramPoster,
     owner: Optional[dict],
+    history: History,
 ) -> None:
     if not owner or (cb.from_user and cb.from_user.id != owner.get("id")):
         return
@@ -209,7 +221,7 @@ async def _handle_callback(
         return
 
     if action == "pub":
-        ok = await publish_pending_item(session, config, item, generator, poster)
+        ok = await publish_pending_item(session, config, item, generator, poster, history)
         if ok:
             posted.mark_posted(item["hash"])
             posted.save()
@@ -220,9 +232,10 @@ async def _handle_callback(
             logger.info("Опубликовано по кнопке: %s", item["title"])
         else:
             await bot.answer_callback_query(
-                callback_query_id=cb.id, text="Не получилось, попробуй ещё раз"
+                callback_query_id=cb.id, text="Не опубликовано: лимит, дубликат или ошибка отправки. Проверь журнал."
             )
     elif action == "skip":
+        history.remember(item,"skipped")
         pending.remove(id8)
         pending.save()
         await _edit_card(bot, item, "\n\n⏭ <b>Пропущено</b>")
@@ -240,9 +253,10 @@ async def _handle_message(
     poster: TelegramPoster,
     owner: Optional[dict],
     owner_path: str,
+    history: History,
 ) -> None:
     user_id = msg.from_user.id if msg.from_user else None
-    if user_id is None:
+    if user_id is None or msg.chat.type != "private":
         return
     action, num = parse_command(msg.text or "")
     chat_id = msg.chat.id
@@ -264,9 +278,7 @@ async def _handle_message(
         targets = (
             list(pending.items)
             if num is None
-            else [pending.items[num - 1]]
-            if 1 <= num <= len(pending.items)
-            else []
+            else [item for item in pending.items if item.get("num")==num]
         )
         if not targets:
             await bot.send_message(
@@ -275,7 +287,7 @@ async def _handle_message(
             return
         ok_count = 0
         for item in list(targets):
-            if await publish_pending_item(session, config, item, generator, poster):
+            if await publish_pending_item(session, config, item, generator, poster, history):
                 posted.mark_posted(item["hash"])
                 posted.save()
                 pending.remove(item["id8"])
@@ -292,11 +304,10 @@ async def _handle_message(
         targets = (
             list(pending.items)
             if num is None
-            else [pending.items[num - 1]]
-            if 1 <= num <= len(pending.items)
-            else []
+            else [item for item in pending.items if item.get("num")==num]
         )
         for item in targets:
+            history.remember(item,"skipped")
             pending.remove(item["id8"])
             pending.save()
             await _edit_card(bot, item, "\n\n⏭ <b>Пропущено</b>")
@@ -318,6 +329,7 @@ async def process_updates(
     generator: ImageGenerator,
     poster: TelegramPoster,
     owner_path: str,
+    history: History,
 ) -> None:
     """Забирает накопившиеся действия владельца (кнопки, команды) и выполняет их."""
     state_dir = os.path.dirname(config.PENDING_JSON_PATH)
@@ -328,8 +340,8 @@ async def process_updates(
     try:
         updates = await bot.get_updates(offset=offset, timeout=0)
     except Exception as exc:
-        logger.error("Не удалось получить обновления Telegram: %s", exc)
-        return
+        logger.error("Не удалось получить обновления Telegram: %s", type(exc).__name__)
+        raise
     if not updates:
         return
 
@@ -339,20 +351,20 @@ async def process_updates(
             if upd.callback_query:
                 await _handle_callback(
                     bot, upd.callback_query, config, session,
-                    pending, posted, generator, poster, owner,
+                    pending, posted, generator, poster, owner, history,
                 )
             elif upd.message and upd.message.text:
                 await _handle_message(
                     bot, upd.message, config, session,
-                    pending, posted, generator, poster, owner, owner_path,
+                    pending, posted, generator, poster, owner, owner_path, history,
                 )
         except Exception as exc:
-            logger.error("Ошибка обработки действия владельца: %s", exc)
+            logger.error("Ошибка обработки действия владельца: %s", type(exc).__name__)
 
     save_json_file(offset_path, {"offset": offset})
 
 
-async def expire_pending(bot: Bot, pending: PendingStore, config: Config) -> None:
+async def expire_pending(bot: Bot, pending: PendingStore, config: Config, history: History) -> None:
     """Убирает из очереди кандидатов, по которым владелец так и не решил."""
     now = datetime.now(timezone.utc)
     keep: List[dict] = []
@@ -362,6 +374,7 @@ async def expire_pending(bot: Bot, pending: PendingStore, config: Config) -> Non
             sent_at = datetime.fromisoformat(item["sent_at"])
             if now - sent_at > timedelta(hours=config.PENDING_TTL_HOURS):
                 await _edit_card(bot, item, "\n\n⌫ <i>Устарело, удалено из очереди</i>")
+                history.remember(item,"expired")
                 expired += 1
                 continue
         except Exception:
@@ -391,9 +404,15 @@ async def send_candidates(
         entry = {
             "id8": item.news_hash[:8],
             "hash": item.news_hash,
-            "title": item.title,
+            "title": getattr(item,"editorial_title",item.title),
+            "original_title": item.title,
+            "editorial_title": getattr(item,"editorial_title",item.title),
+            "editorial_body": getattr(item,"editorial_body","Подробнее — по ссылке на материал."),
+            "source": item.source,
+            "score": item.score,
+            "image_allowed": item.image_allowed,
             "link": item.link,
-            "summary": item.summary,
+            "summary": getattr(item,"editorial_body","Подробнее — по ссылке на материал."),
             "image_url": item.image_url,
             "chat_id": owner["id"],
             "num": num,
@@ -401,10 +420,8 @@ async def send_candidates(
             "msg_id": 0,
             "sent_at": datetime.now(timezone.utc).isoformat(),
         }
-        caption = candidate_caption(item.title, item.summary, item.link, num)
+        caption = candidate_caption(entry["title"], entry["summary"], item.link, num, f"\n\nИсточник: {html.escape(item.source)} · Оценка: {item.score}/100")
         photo_bytes = None
-        if item.image_url:
-            photo_bytes = await ImageGenerator.download_image(session, item.image_url)
         try:
             if photo_bytes:
                 m = await bot.send_photo(
