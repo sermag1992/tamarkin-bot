@@ -16,5 +16,5 @@ jobs:
       - name: Диагностика бота и канала
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          TELEGRAM_CHANNEL_ID: "@sam_sebe_marketer"
         run: python diagnostics.py
