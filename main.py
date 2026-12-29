@@ -20,7 +20,8 @@ from config import BASE_DIR, Config
 from image_generator import ImageGenerator
 from news_parser import fetch_news, PostedStore
 from telegram_poster import TelegramPoster
-from text_hook import RelevanceChecker
+from selection import select_news
+from editorial import History
 
 logging.basicConfig(
     level=logging.INFO,
@@ -47,6 +48,7 @@ async def run_once(session: aiohttp.ClientSession, config: Config) -> None:
     pending = PendingStore(config.PENDING_JSON_PATH)
     state_dir = os.path.dirname(config.PENDING_JSON_PATH)
     owner_path = os.path.join(state_dir, "owner.json")
+    history = History(os.path.join(state_dir, "editorial_history.json"))
 
     api_server = TelegramAPIServer(
         base=f"{config.TELEGRAM_API_BASE}/bot{{token}}/{{method}}",
@@ -66,10 +68,10 @@ async def run_once(session: aiohttp.ClientSession, config: Config) -> None:
     try:
         # 1) сначала выполняем накопившиеся решения владельца (кнопки, команды)
         await process_updates(
-            bot, session, config, pending, store, generator, poster, owner_path
+            bot, session, config, pending, store, generator, poster, owner_path, history
         )
         # 2) чистим очередь от устаревших кандидатов
-        await expire_pending(bot, pending, config)
+        await expire_pending(bot, pending, config, history)
 
         # 3) шлём новые кандидаты, если есть куда и есть место в очереди
         owner = load_json_file(owner_path, None)
@@ -87,40 +89,16 @@ async def run_once(session: aiohttp.ClientSession, config: Config) -> None:
             )
             return
 
-        news = await fetch_news(
-            session,
-            config.RSS_URLS,
-            store,
-            keywords=config.KEYWORDS,
-            stopwords=config.STOPWORDS,
-            max_age_hours=config.MAX_NEWS_AGE_HOURS,
-        )
-        fresh = [i for i in news if i.news_hash not in pending.hashes()]
-        # Семантический фильтр: LLM одним запросом оценивает ВСЕ свежие новости
-        # (до 30) и отсекает нерелевантные ДО отправки владельцу
-        if config.LLM_FILTER_ENABLED and fresh:
-            to_check = fresh[:30]
-            try:
-                verdicts = await RelevanceChecker().check_batch(session, to_check)
-                relevant = []
-                for idx, i in enumerate(to_check, start=1):
-                    verdict = verdicts.get(idx)
-                    if verdict is None:
-                        logger.warning("Фильтр не дал вердикта, пропускаю дальше: %s", i.title)
-                        relevant.append(i)
-                    elif verdict["fit"]:
-                        relevant.append(i)
-                    else:
-                        logger.info(
-                            "Отфильтровано как нерелевантное: %s — %s",
-                            i.title, verdict["reason"],
-                        )
-                fresh = relevant
-            except Exception as exc:
-                # фильтр сломался — не теряем новости, владелец всё равно решает сам
-                logger.warning("Фильтр недоступен (%s), отправляю без фильтрации.", exc)
-
-        batch = fresh[: min(config.CANDIDATES_PER_RUN, free)]
+        fresh = await select_news(session, config, store, history, pending)
+        # One candidate per source in a batch; avoid overwhelming the owner's inbox.
+        batch = []
+        sources = set()
+        for item in fresh:
+            if item.source in sources: continue
+            if not history.allowed({"source": item.source, "link": item.link}, config.MAX_POSTS_PER_DAY, config.MAX_POSTS_PER_SOURCE): continue
+            sources.add(item.source)
+            batch.append(item)
+            if len(batch) >= min(config.CANDIDATES_PER_RUN, free): break
         if not batch:
             logger.info("Новых релевантных новостей для одобрения нет.")
             return
@@ -129,21 +107,35 @@ async def run_once(session: aiohttp.ClientSession, config: Config) -> None:
         logger.info("Отправлено кандидатов владельцу: %d", sent)
 
     except Exception as exc:
-        logger.error("Ошибка цикла: %s", exc)
+        logger.error("Ошибка цикла: %s", type(exc).__name__)
+        if config.CHECK_INTERVAL_MINUTES <= 0:
+            raise
     finally:
         await bot.session.close()
 
 
 async def main() -> None:
+    if "--dry-run" in sys.argv:
+        os.environ.setdefault("TELEGRAM_BOT_TOKEN","123:dry-run")
+        os.environ.setdefault("TELEGRAM_CHANNEL_ID","dry-run")
     config = Config.from_env()
     logging.getLogger().setLevel(
         getattr(logging, config.LOG_LEVEL.upper(), logging.INFO)
     )
     timeout = aiohttp.ClientTimeout(total=180)
+    # Dry-run only RSS + local scoring: no Telegram API or paid model requests.
+    if "--dry-run" in sys.argv:
+        from dataclasses import replace
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            async with aiohttp.ClientSession(timeout=timeout, trust_env=True) as session:
+                items = await select_news(session, replace(config, LLM_FILTER_ENABLED=False), PostedStore(os.path.join(tmp,"posted.json")), History(os.path.join(tmp,"history.json")), PendingStore(os.path.join(tmp,"pending.json")))
+                for item in items[:10]: logger.info("DRY-RUN %d | %s | %s | %s",item.score,item.source,item.title,item.link)
+        return
 
     if config.CHECK_INTERVAL_MINUTES <= 0:
         # Одноразовый режим: один проход и выход (для GitHub Actions / хостинга).
-        async with aiohttp.ClientSession(timeout=timeout) as session:
+        async with aiohttp.ClientSession(timeout=timeout, trust_env=True) as session:
             await run_once(session, config)
         return
 
@@ -153,7 +145,7 @@ async def main() -> None:
         interval_minutes,
         config.TELEGRAM_CHANNEL_ID,
     )
-    async with aiohttp.ClientSession(timeout=timeout) as session:
+    async with aiohttp.ClientSession(timeout=timeout, trust_env=True) as session:
         while True:
             await run_once(session, config)
             logger.info("Следующая проверка через %d минут.", interval_minutes)
