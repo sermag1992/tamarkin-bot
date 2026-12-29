@@ -79,6 +79,18 @@ class AsyncTests(unittest.IsolatedAsyncioTestCase):
             session=SimpleNamespace(post=lambda *a,**k:Response())
             result=await RelevanceChecker().check_batch(session,[item])
             self.assertEqual(result[1]["score"],90)
+    async def test_english_title_fallback(self):
+        item=NewsItem("English guide","https://x.ru","Description","h","now",lang="en")
+        verdict={"i":1,"fit":True,"score":84,"reason":"полезно","title":"English guide","body":"Новый инструмент автоматизирует рекламу. Он доступен в кабинете.","why":"Автоматизация"}
+        class Response:
+            status=200
+            async def __aenter__(self): return self
+            async def __aexit__(self, *exc): pass
+            async def json(self):
+                return {"choices":[{"message":{"content":json.dumps([verdict],ensure_ascii=False)}}]}
+        result=await RelevanceChecker().check_batch(SimpleNamespace(post=lambda *a,**k:Response()),[item])
+        self.assertEqual(result[1]["title"],"Новый инструмент автоматизирует рекламу")
+        self.assertEqual(result[1]["body"],"Он доступен в кабинете.")
     async def test_publish_and_limit(self):
         with TemporaryDirectory() as d:
             history=History(d+"/h.json")
