@@ -39,8 +39,9 @@ LLM-фильтр релевантности → дедупликация → к�
 ## Запуск в GitHub Actions
 
 1. Репозиторий залит на GitHub (ветка `master`).
-2. Секреты (Settings → Secrets and variables → Actions):
-   `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHANNEL_ID`.
+2. Секрет в Settings → Secrets and variables → Actions:
+   `TELEGRAM_BOT_TOKEN`. Канал для публикации — `@sam_sebe_marketer`;
+   боту нужны права администратора с разрешением публиковать сообщения.
 3. Воркфлоу `bot.yml` срабатывает по расписанию и вручную;
    `diagnostics.yml` — только вручную (проверка токена/канала).
 4. Бот должен быть администратором канала.

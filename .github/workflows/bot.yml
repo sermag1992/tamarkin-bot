@@ -31,7 +31,7 @@ jobs:
       - name: Обработать решения владельца и отправить кандидатов
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          TELEGRAM_CHANNEL_ID: "@sam_sebe_marketer"
           RSS_URLS: "https://www.sostav.ru/rss/,https://4pda.to/feed/"
           IMAGE_MODE: "rss"
           TEXT_HOOK_ENABLED: "1"
