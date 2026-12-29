@@ -13,9 +13,10 @@ logger = logging.getLogger(__name__)
 
 
 class TelegramPoster:
-    def __init__(self, bot: Bot, channel_id: str) -> None:
+    def __init__(self, bot: Bot, channel_id: str, topic_id: int) -> None:
         self.bot = bot
         self.channel_id = channel_id
+        self.topic_id = topic_id
 
     @staticmethod
     def build_caption(
@@ -43,6 +44,7 @@ class TelegramPoster:
     async def _send_photo(self, photo: BufferedInputFile, caption: str) -> None:
         await self.bot.send_photo(
             chat_id=self.channel_id,
+            message_thread_id=self.topic_id,
             photo=photo,
             caption=caption,
             parse_mode="HTML",
@@ -52,6 +54,7 @@ class TelegramPoster:
     async def _send_message(self, text: str) -> None:
         await self.bot.send_message(
             chat_id=self.channel_id,
+            message_thread_id=self.topic_id,
             text=text,
             parse_mode="HTML",
         )
@@ -59,31 +62,16 @@ class TelegramPoster:
     async def _send_with_topic_fix(
         self, send_call, error_tag: str
     ) -> bool:
-        """Отправка с авто-лечением TOPIC_CLOSED: открываем «Общее» и повторяем."""
+        """Отправка только в выбранную тему без перенаправления в «Общее»."""
         try:
             await send_call()
             return True
         except TelegramBadRequest as exc:
-            if "TOPIC_CLOSED" not in str(exc):
-                logger.error("%s: ошибка Telegram: %s", error_tag, exc)
-                return False
-            logger.warning("Общая тема канала закрыта — открываю и повторяю...")
-            try:
-                await self.bot.reopen_general_forum_topic(chat_id=self.channel_id)
-            except Exception as reopen_exc:
-                logger.error(
-                    "%s: не удалось открыть общую тему (нужны права админа). "
-                    "Открой её вручную: канал → Обсуждения → «Общее» → Открыть тему. "
-                    "Причина: %s", error_tag, reopen_exc
-                )
-                return False
-            try:
-                await send_call()
-                logger.info("Пост прошёл после открытия общей темы.")
-                return True
-            except Exception as retry_exc:
-                logger.error("%s: повторная отправка не удалась: %s", error_tag, retry_exc)
-                return False
+            logger.error(
+                "%s: ошибка Telegram в теме %s (отправка в «Общее» запрещена): %s",
+                error_tag, self.topic_id, exc,
+            )
+            return False
 
     async def post(
         self, title: str, summary: str, link: str, image_bytes: bytes, hook: str = ""

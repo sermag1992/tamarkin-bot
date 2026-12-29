@@ -30,6 +30,7 @@ class Config:
     CANDIDATES_PER_RUN: int
     MAX_PENDING: int
     PENDING_TTL_HOURS: int
+    TELEGRAM_TOPIC_ID: int = 202
 
     @classmethod
     def from_env(cls) -> "Config":
@@ -61,10 +62,15 @@ class Config:
 
         api_base = (os.getenv("TELEGRAM_API_BASE") or "https://api.telegram.org").rstrip("/")
 
+        topic_id = int(os.getenv("TELEGRAM_TOPIC_ID") or "202")
+        if topic_id <= 1:
+            raise ValueError("TELEGRAM_TOPIC_ID должен указывать на отдельную тему форума")
+
         return cls(
             TELEGRAM_BOT_TOKEN=required["TELEGRAM_BOT_TOKEN"],
             TELEGRAM_API_BASE=api_base,
             TELEGRAM_CHANNEL_ID=required["TELEGRAM_CHANNEL_ID"],
+            TELEGRAM_TOPIC_ID=topic_id,
             RSS_URLS=required["RSS_URLS"],
             IMAGE_MODE=(os.getenv("IMAGE_MODE") or "pollinations").lower(),
             POSTED_JSON_PATH=posted_path,

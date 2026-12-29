@@ -58,7 +58,10 @@ async def run_once(session: aiohttp.ClientSession, config: Config) -> None:
         model=config.OPENAI_IMAGE_MODEL,
         size=config.OPENAI_IMAGE_SIZE,
     )
-    poster = TelegramPoster(bot=bot, channel_id=config.TELEGRAM_CHANNEL_ID)
+    poster = TelegramPoster(
+        bot=bot, channel_id=config.TELEGRAM_CHANNEL_ID,
+        topic_id=config.TELEGRAM_TOPIC_ID,
+    )
 
     try:
         # 1) сначала выполняем накопившиеся решения владельца (кнопки, команды)
