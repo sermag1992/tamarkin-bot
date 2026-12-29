@@ -1,3 +1,4 @@
+import asyncio
 import hashlib
 import html as html_mod
 import json
@@ -8,6 +9,8 @@ from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from typing import List, Optional
+from urllib.parse import urlsplit, urljoin
+from pathlib import Path
 
 import aiohttp
 
@@ -32,6 +35,12 @@ class NewsItem:
     fetched_at: str
     image_url: Optional[str] = None
     published_at: Optional[str] = None
+    source: str = ""
+    lang: str = "ru"
+    source_priority: int = 80
+    age_hours: float = 0
+    score: int = 0
+    image_allowed: bool = False
 
 
 class PostedStore:
@@ -123,15 +132,15 @@ def _parse_pub_date(item) -> Optional[str]:
 
 def _is_recent(published_at: Optional[str], max_hours: int) -> bool:
     if not published_at:
-        return True
+        return False
     try:
         dt = datetime.fromisoformat(published_at)
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         age = datetime.now(timezone.utc) - dt
-        return age <= timedelta(hours=max_hours)
+        return timedelta(hours=-2) <= age <= timedelta(hours=max_hours)
     except Exception:
-        return True
+        return False
 
 
 def _matches_filter(title: str, summary: str, keywords: List[str], stopwords: List[str]) -> bool:
@@ -144,74 +153,85 @@ def _matches_filter(title: str, summary: str, keywords: List[str], stopwords: Li
     return True
 
 
-@retry_async(retries=3, base_delay=1.0)
-async def _fetch_rss_text(session: aiohttp.ClientSession, rss_url: str) -> str:
-    async with session.get(
-        rss_url, headers=RSS_HEADERS, timeout=aiohttp.ClientTimeout(total=30)
-    ) as response:
+
+def load_sources():
+    path=Path(__file__).with_name("sources.json")
+    return [s for s in json.loads(path.read_text(encoding="utf-8")) if s.get("enabled")]
+
+def parse_feed(xml_text, source, store, keywords, stopwords, max_age_hours):
+    root=ET.fromstring(xml_text)
+    entries=root.findall(".//item")
+    if not entries and root.tag.split("}")[-1] != "rss":
+        entries=root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    # RSS and Atom fallback. Do not equate HTML/blocked page to empty RSS.
+    if root.tag.split("}")[-1] not in ("rss","feed","RDF"):
+        raise ValueError("not RSS/Atom")
+    result=[]
+    report={"received":len(entries),"old":0,"duplicate":0,"filtered":0,"accepted":0}
+    for item in entries:
+        fields={e.tag.split("}")[-1]:e for e in item}
+        def value(*keys):
+            return next((fields[k].text for k in keys if k in fields and fields[k].text),"")
+        title=_clean_html(value("title"))
+        link=value("link")
+        if not link:
+            link=next((e.get("href","") for e in item if e.tag.split("}")[-1]=="link" and e.get("rel","alternate")=="alternate"),"")
+        link=urljoin(source["url"],link) if link else ""
+        if not title or urlsplit(link).scheme not in ("http","https"):
+            report["filtered"]+=1; continue
+        raw_date=value("pubDate","published","updated","date")
+        try:
+            try: dt=parsedate_to_datetime(raw_date)
+            except (ValueError,TypeError): dt=datetime.fromisoformat(raw_date.replace("Z","+00:00"))
+            if dt.tzinfo is None: dt=dt.replace(tzinfo=timezone.utc)
+            published_at=dt.astimezone(timezone.utc).isoformat()
+        except (ValueError,TypeError,AttributeError): published_at=None
+        if not _is_recent(published_at,max_age_hours):
+            report["old"]+=1; continue
+        description=value("description","summary","encoded","content")
+        news_hash=_hash_title(title)
+        if store.is_posted(news_hash):
+            report["duplicate"]+=1; continue
+        if not _matches_filter(title,description,keywords,stopwords):
+            report["filtered"]+=1; continue
+        summary=(_summarize(description) or title)[:650]
+        img=_extract_image_url(item,description)
+        result.append(NewsItem(_truncate_title(title,180),link,summary,news_hash,
+                    datetime.now(timezone.utc).isoformat(),img,published_at,
+                    source["name"],source.get("lang","ru"),source.get("priority",80),
+                    max(0,(datetime.now(timezone.utc)-dt).total_seconds()/3600)))
+        result[-1].image_allowed=bool(source.get("allow_image",False))
+        report["accepted"]+=1
+    return result,report
+
+@retry_async(retries=2, base_delay=1.0)
+async def _fetch_rss_text(session, rss_url):
+    async with session.get(rss_url,headers={"User-Agent":"TamarkinMarketingBot/2.0 RSS reader"},timeout=aiohttp.ClientTimeout(total=70)) as response:
         response.raise_for_status()
-        # response.text() сам учитывает charset из заголовка (например,
-        # 4PDA отдаёт ленту в windows-1251)
-        return await response.text()
+        data=bytearray()
+        async for chunk in response.content.iter_chunked(65536):
+            data.extend(chunk)
+            if len(data)>6*1024*1024: raise ValueError("RSS too large")
+        return bytes(data)
 
-
-async def fetch_news(
-    session: aiohttp.ClientSession,
-    rss_urls: str,
-    store: PostedStore,
-    keywords: List[str],
-    stopwords: List[str],
-    max_age_hours: int,
-) -> List[NewsItem]:
-    """Получение свежих непопубликованных новостей из одного или нескольких RSS."""
-    urls = [u.strip() for u in rss_urls.split(",") if u.strip()]
-    items: List[NewsItem] = []
-
-    for url in urls:
-        try:
-            xml_text = await _fetch_rss_text(session, url)
-        except Exception as exc:
-            logger.error("Ошибка загрузки RSS %s: %s", url, exc)
-            continue
-
-        try:
-            root = ET.fromstring(xml_text)
-        except ET.ParseError as exc:
-            logger.error("Некорректный XML в RSS %s: %s", url, exc)
-            continue
-
-        for item in root.findall(".//item"):
-            title = _clean_html(item.findtext("title") or "")
-            link = item.findtext("link") or ""
-            description = item.findtext("description") or ""
-            if not title or not link:
-                continue
-
-            news_hash = _hash_title(title)
-            if store.is_posted(news_hash):
-                continue
-
-            if not _matches_filter(title, description, keywords, stopwords):
-                continue
-
-            published_at = _parse_pub_date(item)
-            if not _is_recent(published_at, max_age_hours):
-                continue
-
-            summary = _summarize(description) or title
-            image_url = _extract_image_url(item, description)
-
-            items.append(
-                NewsItem(
-                    title=_truncate_title(title),
-                    link=link,
-                    summary=summary,
-                    news_hash=news_hash,
-                    fetched_at=datetime.now(timezone.utc).isoformat(),
-                    image_url=image_url,
-                    published_at=published_at,
-                )
-            )
-
-    items.sort(key=lambda x: x.published_at or "", reverse=True)
-    return items
+async def fetch_news(session,rss_urls,store,keywords,stopwords,max_age_hours):
+    configured=load_sources()
+    known={s["url"]:s for s in configured}
+    sources=([known.get(u.strip(),{"name":urlsplit(u).netloc,"url":u.strip(),"lang":"ru","priority":75}) for u in rss_urls.split(",") if u.strip()] if rss_urls else configured)
+    sem=asyncio.Semaphore(5)
+    async def one(s):
+        async with sem:
+            try:
+                raw=await _fetch_rss_text(session,s["url"])
+                items,stats=parse_feed(raw,s,store,keywords,stopwords,max_age_hours)
+                logger.info("RSS %s: %s%s",s["name"],stats," — нет свежих материалов" if not items else "")
+                return items,True
+            except Exception as exc:
+                logger.warning("RSS %s недоступна: %s",s["name"],exc)
+                return [],False
+    responses=await asyncio.gather(*(one(s) for s in sources))
+    ok=sum(success for _,success in responses)
+    items=[i for group,_ in responses for i in group]
+    logger.info("RSS: %s/%s успешно; свежих: %s; ошибок: %s",ok,len(sources),len(items),len(sources)-ok)
+    if not ok: raise RuntimeError("Все RSS недоступны")
+    return sorted(items,key=lambda x:x.published_at or "",reverse=True)

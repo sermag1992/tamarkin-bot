@@ -31,13 +31,15 @@ class Config:
     MAX_PENDING: int
     PENDING_TTL_HOURS: int
     TELEGRAM_TOPIC_ID: int = 202
+    MIN_NEWS_SCORE: int = 75
+    MAX_POSTS_PER_DAY: int = 5
+    MAX_POSTS_PER_SOURCE: int = 2
 
     @classmethod
     def from_env(cls) -> "Config":
         required = {
             "TELEGRAM_BOT_TOKEN": os.getenv("TELEGRAM_BOT_TOKEN"),
             "TELEGRAM_CHANNEL_ID": os.getenv("TELEGRAM_CHANNEL_ID"),
-            "RSS_URLS": os.getenv("RSS_URLS"),
         }
         missing = [k for k, v in required.items() if not v]
         if missing:
@@ -48,9 +50,9 @@ class Config:
         default_keywords = "AI,ИИ,искусственный интеллект,маркетинг,реклама,бренд,SEO,трафик,конверсия,бизнес,продажи,автоматизация,ChatGPT,OpenAI,агент"
         default_stopwords = "курс валют,спорт,шоу-бизнес,происшествия,выборы,погода"
 
-        keywords_raw = os.getenv("KEYWORDS") or default_keywords
+        keywords_raw = os.getenv("KEYWORDS", "")
         stopwords_raw = os.getenv("STOPWORDS") or default_stopwords
-        max_age_raw = os.getenv("MAX_NEWS_AGE_HOURS") or "24"
+        max_age_raw = os.getenv("MAX_NEWS_AGE_HOURS") or "48"
         interval_raw = os.getenv("CHECK_INTERVAL_MINUTES") or "60"
 
         posted_path = os.getenv("POSTED_JSON_PATH") or "posted.json"
@@ -63,7 +65,7 @@ class Config:
         api_base = (os.getenv("TELEGRAM_API_BASE") or "https://api.telegram.org").rstrip("/")
 
         topic_id = int(os.getenv("TELEGRAM_TOPIC_ID") or "202")
-        if topic_id <= 1:
+        if topic_id != 202:
             raise ValueError("TELEGRAM_TOPIC_ID должен указывать на отдельную тему форума")
 
         return cls(
@@ -71,7 +73,7 @@ class Config:
             TELEGRAM_API_BASE=api_base,
             TELEGRAM_CHANNEL_ID=required["TELEGRAM_CHANNEL_ID"],
             TELEGRAM_TOPIC_ID=topic_id,
-            RSS_URLS=required["RSS_URLS"],
+            RSS_URLS=os.getenv("RSS_URLS") or "",
             IMAGE_MODE=(os.getenv("IMAGE_MODE") or "pollinations").lower(),
             POSTED_JSON_PATH=posted_path,
             LOG_LEVEL=os.getenv("LOG_LEVEL") or "INFO",
@@ -94,4 +96,7 @@ class Config:
             CANDIDATES_PER_RUN=int(os.getenv("CANDIDATES_PER_RUN") or "3"),
             MAX_PENDING=int(os.getenv("MAX_PENDING") or "5"),
             PENDING_TTL_HOURS=int(os.getenv("PENDING_TTL_HOURS") or "24"),
+            MIN_NEWS_SCORE=int(os.getenv("MIN_NEWS_SCORE") or "75"),
+            MAX_POSTS_PER_DAY=int(os.getenv("MAX_POSTS_PER_DAY") or "5"),
+            MAX_POSTS_PER_SOURCE=int(os.getenv("MAX_POSTS_PER_SOURCE") or "2"),
         )
