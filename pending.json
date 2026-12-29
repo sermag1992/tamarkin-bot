@@ -1,31 +1,5 @@
 [
   {
-    "id8": "bf39f7fb",
-    "hash": "bf39f7fb854660fc1684a27fd35e4421412de0ba436e8983cb705f364de5a8cb",
-    "title": "ИИ для синтеза речи поместился в QR-код",
-    "link": "https://4pda.to/2026/12/27/464723/ii_dlya_sinteza_rechi_pomestilsya_v_qr_kod/",
-    "summary": "Разработчик из Ampixa Labs создал одну из самых компактных нейросетей для озвучки текста. Её уменьшенную версию удалось уместить в обычный QR-код размером всего 2,8 КБ. Более крупный вариант работает без [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 29,
-    "kind": "text",
-    "msg_id": 155,
-    "sent_at": "2026-12-27T22:58:13.391887+00:00"
-  },
-  {
-    "id8": "94d2d41b",
-    "hash": "94d2d41bacc3b4e7711c158ebcbc6c6343210d799c933ea475ab68827e8b0293",
-    "title": "400 роботов Figure с «общим сознанием» учатся выполнять бытовые задачи [ВИДЕО]",
-    "link": "https://4pda.to/2026/12/27/464823/400_robotov_figure_s_obschim_soznaniem_uchatsya_vypolnyat_bytovye_zadachi_video/",
-    "summary": "Компания Figure AI открыла тренировочный центр The Loop, где 400 гуманоидных роботов Figure 03 одновременно учатся выполнять задачи. Пока их главная работа — загружать посуду в посудомоечные машины. Справляются [...]",
-    "image_url": null,
-    "chat_id": 458668130,
-    "num": 30,
-    "kind": "text",
-    "msg_id": 156,
-    "sent_at": "2026-12-27T22:58:13.570133+00:00"
-  },
-  {
     "id8": "f2a1acd8",
     "hash": "f2a1acd8deb8614e9200cf063a785b80743791b14ba18b72b8cf87208b009f97",
     "title": "Star Wars: Knights of the Old Republic получила русский дубляж",
@@ -63,5 +37,31 @@
     "kind": "photo",
     "msg_id": 159,
     "sent_at": "2026-12-28T21:06:24.443651+00:00"
+  },
+  {
+    "id8": "485af506",
+    "hash": "485af506b436df14446973e1759d38c06ecfe19158f61c3d8bde1eb62f6343c1",
+    "title": "ФАС выявила картель при закупках детских новогодних подарков почти на 1,4 млрд рублей",
+    "link": "https://www.sostav.ru/publication/fas-vyyavila-kartel-pri-zakupkakh-detskikh-novogodnikh-podarkov-pochti-na-1-4-mlrd-rublej-89905.html",
+    "summary": "Три компании подозреваются в сговоре на 54 торгах",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/29/preview/89905_st.jpg",
+    "chat_id": 458668130,
+    "num": 34,
+    "kind": "photo",
+    "msg_id": 160,
+    "sent_at": "2026-12-29T03:37:58.770712+00:00"
+  },
+  {
+    "id8": "9ff51e36",
+    "hash": "9ff51e365eef1b0048934da5f8b4ebf30e95bd413c16b1e3c017ea8aa03857c3",
+    "title": "Путин снизил налог на прибыль для российских производителей мультфильмов до 3%",
+    "link": "https://www.sostav.ru/publication/putin-snizil-nalog-na-pribyl-dlya-rossijskikh-proizvoditelej-multfilmov-do-3-89903.html",
+    "summary": "Получить льготу смогут анимационные студии, которые соответствуют требованиям",
+    "image_url": "https://www.sostav.ru/images/news/2026/12/29/preview/89903_st.jpg",
+    "chat_id": 458668130,
+    "num": 35,
+    "kind": "photo",
+    "msg_id": 161,
+    "sent_at": "2026-12-29T03:38:02.037634+00:00"
   }
 ]
