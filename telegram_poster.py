@@ -1,3 +1,4 @@
+import asyncio
 import html
 import logging
 
@@ -6,6 +7,7 @@ from aiogram.exceptions import TelegramBadRequest
 from aiogram.types import BufferedInputFile
 
 from image_generator import retry_async
+from watermark import apply_watermark
 
 logger = logging.getLogger(__name__)
 
@@ -88,6 +90,7 @@ class TelegramPoster:
     ) -> bool:
         """Публикация поста с картинкой. Возвращает True при успехе."""
         caption = self.build_caption(title, summary, link, hook)
+        image_bytes = await asyncio.to_thread(apply_watermark, image_bytes)
         photo = BufferedInputFile(file=image_bytes, filename="news.jpg")
         try:
             ok = await self._send_with_topic_fix(
