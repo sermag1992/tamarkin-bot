@@ -1,10 +1,7 @@
 name: tamarkin-bot
 
 on:
-  schedule:
-    # каждые 15 минут: избыточность на случай, когда GitHub роняет плановые запуски
-    - cron: "11,26,41,56 * * * *"
-  workflow_dispatch: {}  # ручной запуск кнопкой в интерфейсе
+  workflow_dispatch: {}  # расписание перенесено на REG.RU
 
 permissions:
   contents: write  # нужен, чтобы коммитить posted.json и очередь одобрений
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   post:
+    if: ${{ false }}  # бот работает на REG.RU
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
