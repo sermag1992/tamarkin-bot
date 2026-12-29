@@ -1,4 +1,5 @@
 import io
+import json
 import unittest
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
@@ -12,6 +13,7 @@ from editorial import History, score, similar, deduplicate_rank
 from approvals import brand_background, publish_pending_item
 from telegram_poster import TelegramPoster
 from watermark import apply_watermark
+from text_hook import RelevanceChecker
 
 class EditorTest(unittest.TestCase):
     def item(self,title="Яндекс запустил новый инструмент рекламы для бизнеса",link="https://a.example/1",source="Test"):
@@ -64,6 +66,19 @@ class EditorTest(unittest.TestCase):
         with self.assertRaises(ValueError): TelegramPoster(None,"test",1)
 
 class AsyncTests(unittest.IsolatedAsyncioTestCase):
+    async def test_llm_json_list_and_object(self):
+        item=NewsItem("Новости рекламы","https://x.ru","Новый инструмент","h","now")
+        verdict={"i":1,"fit":True,"score":90,"reason":"полезно","title":"Новости рекламы","body":"Новый инструмент для бизнеса","why":"Оптимизация"}
+        for output in ([verdict], {"verdicts":[verdict]}):
+            class Response:
+                status=200
+                async def __aenter__(self): return self
+                async def __aexit__(self, *exc): pass
+                async def json(self):
+                    return {"choices":[{"message":{"content":json.dumps(output,ensure_ascii=False)}}]}
+            session=SimpleNamespace(post=lambda *a,**k:Response())
+            result=await RelevanceChecker().check_batch(session,[item])
+            self.assertEqual(result[1]["score"],90)
     async def test_publish_and_limit(self):
         with TemporaryDirectory() as d:
             history=History(d+"/h.json")
