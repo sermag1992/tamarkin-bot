@@ -36,6 +36,7 @@ def _parse_hook(text: str) -> Optional[Dict[str, str]]:
         data = json.loads(_strip_fences(text))
     except (json.JSONDecodeError, ValueError):
         return None
+    if not isinstance(data, dict): return None
     hook, body = data.get("hook"), data.get("body")
     if not isinstance(hook, str) or not isinstance(body, str):
         return None
@@ -94,6 +95,7 @@ class RelevanceChecker:
             "model": self.model,
             "messages": [{"role": "user", "content": self.build_prompt(items, previous)}],
             "temperature": self.temperature,
+            "max_tokens": 5500,
         }
         async with session.post(
             TEXT_API_URL, json=payload, timeout=aiohttp.ClientTimeout(total=45)
@@ -107,7 +109,9 @@ class RelevanceChecker:
         try:
             parsed = json.loads(_strip_fences(content))
             verdicts = {}
-            for v in parsed.get("verdicts", []):
+            rows = parsed if isinstance(parsed, list) else parsed.get("verdicts", []) if isinstance(parsed, dict) else []
+            for v in rows:
+                if not isinstance(v, dict): continue
                 i = v.get("i")
                 if isinstance(i, int) and 1 <= i <= len(items):
                     fit, score = v.get("fit"), v.get("score")
