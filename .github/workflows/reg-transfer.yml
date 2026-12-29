@@ -1,0 +1,45 @@
+name: One-time encrypted REG migration
+on:
+  push:
+    branches: [reg-transfer-20261229]
+    paths: ['.github/workflows/reg-transfer.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Seal existing configuration to the REG server public key
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        shell: bash
+        run: |
+          set +x
+          set -euo pipefail
+          umask 077
+          test -n "$TELEGRAM_BOT_TOKEN"
+          test -n "$TELEGRAM_CHANNEL_ID"
+          cat > "${RUNNER_TEMP}/reg-public.pem" <<'PEM'
+          -----BEGIN PUBLIC KEY-----
+          MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAoXZLHahssJ6L3Lbh6p59
+          1JxhXTXW/Yr6Jv8WqGKZwGcrhQ7bRtbvOMN/9EK8WJhJSgejtF13WcjguXKCb9U2
+          YInnvp95HUaF5G+SwacpXRLpQZZt5zHjoKA0f3sXUwNpv1OIsrhrxkCqE3kX4IEJ
+          wRzYAxcdg8oODgnC7z60PKtM2Ok0x1o2imZkQ3qdQ9g/xr2v8swPyxCV/FvUtZyt
+          DBYc5Kr0zI0rL4Xu2ZCxN3k7PrJ8BnFrc0z3wSNwnc3+/6g3gAyooijUmW/CF7yx
+          GMc9jwZeUMdjgrHVSwMP2fATuixUPOwyT7AJ48zEkmpAYJwINFc7pVGjp2ieA14D
+          RlerhKOCSHwd9C1R4gZlevp4BlHYA9WJ0dWfE/3AULHA56hRaTTnIaJKXR+iUE2x
+          5N52D4JDEybkhkAinbneeUIHaBtrqmZu1sBSQTUkP6Vs0H3tHKHYpys7Hm5Wie3V
+          1eBamBpj26KRvFj8NoTJ4F6dd2oLIj2vm2U3Yy9D7RkhAgMBAAE=
+          -----END PUBLIC KEY-----
+          PEM
+          printf '%s\n' "$TELEGRAM_BOT_TOKEN" "$TELEGRAM_CHANNEL_ID" | openssl pkeyutl -encrypt -pubin -inkey "${RUNNER_TEMP}/reg-public.pem" -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -pkeyopt rsa_mgf1_md:sha256 -out "${RUNNER_TEMP}/reg-config.enc"
+          test -s "${RUNNER_TEMP}/reg-config.enc"
+      - name: Upload encrypted envelope (no plaintext)
+        uses: actions/upload-artifact@v4
+        with:
+          name: reg-encrypted-envelope
+          path: ${{ runner.temp }}/reg-config.enc
+          retention-days: 1
+          if-no-files-found: error
