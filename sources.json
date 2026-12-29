@@ -1,0 +1,12 @@
+[
+  {"name":"Sostav","url":"https://www.sostav.ru/rss/","lang":"ru","enabled":true,"priority":92},
+  {"name":"Cossa","url":"https://www.cossa.ru/rss/","lang":"ru","enabled":true,"priority":93},
+  {"name":"AdIndex","url":"https://adindex.ru/news/news.rss","lang":"ru","enabled":true,"priority":91},
+  {"name":"ppc.world","url":"https://ppc.world/feed/","lang":"ru","enabled":true,"priority":96},
+  {"name":"RB.RU","url":"https://rb.ru/feeds/news/","lang":"ru","enabled":true,"priority":83},
+  {"name":"Хабр — ИИ","url":"https://habr.com/rss/hub/artificial_intelligence/all/","lang":"ru","enabled":true,"priority":84},
+  {"name":"Search Engine Journal","url":"https://www.searchenginejournal.com/feed/","lang":"en","enabled":true,"priority":90},
+  {"name":"Marketing Dive","url":"https://www.marketingdive.com/feeds/news/","lang":"en","enabled":true,"priority":86},
+  {"name":"Google AI","url":"https://blog.google/technology/ai/rss/","lang":"en","enabled":true,"priority":87},
+  {"name":"OpenAI","url":"https://openai.com/news/rss.xml","lang":"en","enabled":true,"priority":90}
+]
