@@ -16,6 +16,8 @@ class TelegramPoster:
     def __init__(self, bot: Bot, channel_id: str, topic_id: int) -> None:
         self.bot = bot
         self.channel_id = channel_id
+        if topic_id != 202:
+            raise ValueError("Разрешена только тема 202")
         self.topic_id = topic_id
 
     @staticmethod
@@ -33,14 +35,16 @@ class TelegramPoster:
         footer = f"\n\nИсточник: <a href=\"{esc_link}\">Читать оригинал</a>"
 
         budget = 1024 - len(hook_part) - len(header) - len(footer)
-        body = html.escape(summary)
-        if len(body) > budget:
-            cut = body[: budget - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–—")
-            body = cut + "…"
+        plain = summary.strip()
+        if plain.casefold() == title.casefold():
+            plain = "Подробнее — по ссылке на материал."
+        body = html.escape(plain)
+        while len(body) > max(0,budget) and plain:
+            plain = plain[:max(0,len(plain)-20)].rstrip()
+            body = html.escape(plain + "…") if plain else ""
 
         return hook_part + header + body + footer
 
-    @retry_async(retries=3, base_delay=1.0)
     async def _send_photo(self, photo: BufferedInputFile, caption: str) -> None:
         await self.bot.send_photo(
             chat_id=self.channel_id,
@@ -50,7 +54,6 @@ class TelegramPoster:
             parse_mode="HTML",
         )
 
-    @retry_async(retries=3, base_delay=1.0)
     async def _send_message(self, text: str) -> None:
         await self.bot.send_message(
             chat_id=self.channel_id,
